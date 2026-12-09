@@ -1,0 +1,401 @@
+<!--
+// Written by Muhab Elkattawy (Section RB) and Lee Pacello (Section RO)
+// We pledge our honor that we have abided by the Stevens Honor System
+
+// Written by Lee Pacello BEGIN
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Schedule Maker</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.22/index.global.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    .course {
+      border: 1px solid #ccc;
+      margin-bottom: 8px;
+      padding: 10px;
+    }
+    .course-info {
+      color: #555;
+      font-size: 0.9em;
+    }
+    .fc .fc-event {
+      border-width: 2px;
+    }
+    #calendar {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body x-data="schedule_maker()" x-init="init()" x-cloak>
+  <div class="container">
+    <h1>Schedule maker</h1>
+    <div class="row g-2 align-items-end mb-3">
+      <div class="col-md-4">
+        <label for="schedule-select" class="form-label">Saved schedule</label>
+        <select
+          id="schedule-select"
+          class="form-select"
+          x-model="active_schedule"
+          @change="switch_schedule()"
+        >
+          <template x-for="(schedule, id) in schedules" :key="id">
+            <option :value="id" x-text="schedule.name"></option>
+          </template>
+        </select>
+      </div>
+      <div class="col-md-4">
+        <label for="new-schedule-name" class="form-label">New schedule name</label>
+        <input
+          id="new-schedule-name"
+          class="form-control"
+          x-model="new_schedule"
+          placeholder="e.g. Fall semester"
+          @keydown.enter="create_schedule()"
+        >
+      </div>
+      <div class="col-md-2">
+        <button class="btn btn-primary" @click="create_schedule()">
+          Create schedule
+        </button>
+      </div>
+    </div>
+    <div class="row">
+      <aside class="col-md-4">
+        <h2>Find courses</h2>
+        <input
+          class="form-control"
+          type="search"
+          placeholder="Search courses or instructors"
+          x-model="search"
+        >
+        <p class="text-danger" x-show="message" x-text="message"></p>
+        <div>
+          <template x-for="course in course_query()" :key="course.id">
+            <div class="course">
+              <strong x-text="course.title || 'Untitled course'"></strong>
+              <div class="course-info" x-text="meeting_label(course)"></div>
+              <div class="course-info" x-text="room_label(course)"></div>
+              <div class="course-info" x-text="course.instructor || 'Instructor TBA'"></div>
+              <div class="course-info">
+                Enrolled: <span x-text="course.enrolled_capacity || 'Not available'"></span>
+              </div>
+              <div
+                x-show="course.status === 'Waitlist' || course.status === 'Closed'"
+                class="mt-1"
+              >
+                <span
+                  class="badge"
+                  :class="course.status === 'Closed' ? 'text-bg-danger' : 'text-bg-warning'"
+                  x-text="course.status === 'Closed' ? 'Closed' : 'Waitlist'"
+                ></span>
+              </div>
+              <button
+                class="btn btn-sm"
+                :class="has(course) ? 'btn-secondary' : 'btn-primary'"
+                @click="has(course) ? remove(course) : add(course)"
+                x-text="has(course) ? 'Remove' : 'Add'"
+              ></button>
+            </div>
+          </template>
+          <p x-show="course_query().length === 0">No matching courses.</p>
+        </div>
+      </aside>
+      <section class="col-md-8">
+        <div id="calendar"></div>
+      </section>
+    </div>
+  </div>
+  <script>
+    function get_courses() {
+      try {
+        return JSON.parse(localStorage.getItem("course-schedule") || "[]");
+      } catch {
+        return [];
+      }
+    }
+    function get_schedules() {
+      try {
+        const saved = JSON.parse(localStorage.getItem("course-schedules") || "{}");
+        if (saved && typeof saved === "object" && !Array.isArray(saved)) return saved;
+      } catch {}
+
+      return {};
+    }
+    function schedule_maker() {
+      return {
+        courses: [],
+        selected: [],
+        schedules: {},
+        active_schedule: "",
+        new_schedule: "",
+        search: "",
+        message: "",
+        async init() {
+          this.schedules = get_schedules();
+          if (Object.keys(this.schedules).length === 0) {
+            this.schedules = {
+              "schedule-1": { name: "My schedule", courses: [] }
+            };
+          }
+          this.active_schedule = Object.keys(this.schedules)[0];
+          this.selected = (this.schedules[this.active_schedule].courses || []).map(String);
+          this.save_schedules();
+          
+          try {
+            const response = await fetch("/api/courses");
+            if (!response.ok) throw new Error("Course request failed");
+            this.courses = await response.json();
+            calendar = new FullCalendar.Calendar(
+              document.getElementById("calendar"),
+              {
+                initialView: "timeGridWeek",
+                firstDay: 1,
+                allDaySlot: false,
+                slotMinTime: "07:00:00",
+                slotMaxTime: "22:00:00",
+                height: "auto",
+                slotEventOverlap: true,
+                headerToolbar: {
+                  left: "prev,next today",
+                  center: "title",
+                  right: "timeGridWeek,timeGridDay"
+                },
+                datesSet: () => this.renderEvents(),
+                eventClick: info => {
+                  const id = info.event.extendedProps.courseId;
+                  const course = this.courses.find(c => String(c.id) === id);
+                  if (course) this.remove(course);
+                }
+              }
+            );
+            calendar.render();
+          } catch (error) {
+            console.error(error);
+            this.message = "LOAD FAILURE";
+          }
+        },
+        course_query() {
+          const query = this.search.toLowerCase().trim();
+          return this.courses.filter(course =>
+            [
+              course.title,
+              course.instructor,
+              course.campus,
+              course.status
+            ].join(" ").toLowerCase().includes(query)
+          );
+        },
+        course_select() {
+          return this.courses.filter(course => this.has(course));
+        },
+        has(course) {
+          return this.selected.includes(String(course.id));
+        },
+        add(course) {
+          if (!this.meeting(course)) {
+            this.message = "FAILED TO PARSE TIME";
+            return;
+          }
+          this.selected.push(String(course.id));
+          this.save();
+          this.message = "";
+          this.renderEvents();
+        },
+        remove(course) {
+          this.selected = this.selected.filter(id => id !== String(course.id));
+          this.save();
+          this.message = "";
+          this.renderEvents();
+        },
+        save_schedules() {
+          localStorage.setItem("course-schedules", JSON.stringify(this.schedules));
+        },
+<!--Written by Lee Pacello END-->
+<!--AI Generated BEGIN-->
+        save() {
+          if (!this.active_schedule || !this.schedules[this.active_schedule]) return;
+
+          this.schedules[this.active_schedule].courses = [...this.selected];
+          this.save_schedules();
+        },
+        switch_schedule() {
+          const schedule = this.schedules[this.active_schedule];
+          this.selected = schedule ? (schedule.courses || []).map(String) : [];
+          this.message = "";
+          this.renderEvents();
+        },
+        create_schedule() {
+          const name = this.new_schedule.trim();
+          if (!name) {
+            this.message = "Name required";
+            return;
+          }
+          const id = globalThis.crypto?.randomUUID?.()
+            || `schedule-${Date.now()}-${Math.random().toString(36).slice(2)}`;
+          this.schedules[id] = { name, courses: [] };
+          this.active_schedule = id;
+          this.selected = [];
+          this.new_schedule = "";
+          this.message = "";
+          this.save_schedules();
+          this.renderEvents();
+        },
+<!--AI Generated END-->
+<!--Written by Lee Pacello BEGIN-->
+        meeting(course) {
+          if (
+            Array.isArray(course.days) &&
+            course.days.length &&
+            Number(course.end) > Number(course.start)
+          ) {
+            return {
+              days: course.days.map(Number),
+              start: Number(course.start),
+              end: Number(course.end)
+            };
+          }
+<!--Written by Lee Pacello END-->
+
+<!--AI Generated BEGIN-->
+          const match = String(course.time_place || "").match(
+            /^\s*.*?\s*\|\s*((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)(?:\s*\/\s*(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday))*)\s*\|\s*(\d{1,2}:\d{2}\s*[AP]M)\s*-\s*(\d{1,2}:\d{2}\s*[AP]M)\s*$/i
+          );
+<!--AI Generated END-->
+<!--Written by Muhab Elkattawy BEGIN-->
+          if (!match) return null;
+          const dayNumber = {
+            monday: 0,
+            tuesday: 1,
+            wednesday: 2,
+            thursday: 3,
+            friday: 4,
+            saturday: 5,
+            sunday: 6
+          };
+          const minutes = value => {
+            const time = value.match(/^(\d{1,2}):(\d{2})\s*([AP]M)$/i);
+            if (!time) return NaN;
+            const hour = Number(time[1]) % 12;
+            const afternoon = time[3].toUpperCase() === "PM";
+            return (hour + (afternoon ? 12 : 0)) * 60 + Number(time[2]);
+          };
+          const meeting = {
+            days: match[1]
+              .split(/\s*\/\s*/)
+              .map(day => dayNumber[day.toLowerCase()]),
+            start: minutes(match[2]),
+            end: minutes(match[3])
+          };
+          return meeting.days.every(Number.isInteger) && meeting.end > meeting.start ? meeting : null; },
+        meeting_label(course) {
+          const meeting = this.meeting(course);
+          if (!meeting) return course.time_place || "Meeting time unavailable";
+
+          const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+
+          const time_ = minutes => {
+            const date = new Date(
+              2000, 0, 1,
+              Math.floor(minutes / 60),
+              minutes % 60
+            );
+            return date.toLocaleTimeString([], {
+              hour: "numeric",
+              minute: "2-digit"
+            });
+          };
+
+          return `${meeting.days.map(day => days[day]).join("/")} · ` +
+            `${time_(meeting.start)}–${time_(meeting.end)}`;
+        },
+        room_label(course) {
+          const room = String(course.time_place || "").split("|")[0].trim();
+          return room || "Room unavailable";
+        },
+<!--Written by Muhab Elkattawy END-->
+<!--AI Generated BEGIN-->
+        course_color(course) {
+          const key = String(course.id ?? course.title ?? "");
+          let hash = 0;
+
+          for (const character of key) {
+            hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
+          }
+
+          const hue = (hash * 137.508) % 360;
+          return {
+            background: `hsl(${hue} 70% 82%)`,
+            border: `hsl(${hue} 70% 48%)`,
+            text: `hsl(${hue} 75% 24%)`
+          };
+        },
+<!--AI Generated END-->
+<!--Written by Muhab Elkattawy BEGIN-->
+        renderEvents() {
+          if (typeof calendar === "undefined" || !calendar) return;
+          const week_start = new Date(calendar.view.currentStart);
+          const weekday_ = (week_start.getDay() + 6) % 7;
+          week_start.setDate(week_start.getDate() - weekday_);
+          const events = [];
+          for (const course of this.course_select()) {
+            const meeting = this.meeting(course);
+            const colors = this.course_color(course);
+            if (!meeting) continue;
+            for (const day of meeting.days) {
+              const date = new Date(week_start);
+              date.setDate(date.getDate() + day);
+              const start = new Date(date);
+              start.setHours(
+                Math.floor(meeting.start / 60),
+                meeting.start % 60,
+                0,
+                0
+              );
+              const end = new Date(date);
+              const status = String(course.status || "").toLowerCase();
+              const waitlisted = status === "waitlist";
+              const closed = status === "closed";
+              end.setHours(
+                Math.floor(meeting.end / 60),
+                meeting.end % 60,
+                0,
+                0
+              );
+              events.push({
+                title: course.title || "Untitled",
+                start,
+                end,
+                backgroundColor: colors.background,
+                borderColor: (closed || waitlisted) ? "black" : colors.border,
+                textColor: (closed || waitlisted) ? "black" : colors.text,
+                extendedProps: { courseId: String(course.id) }
+              });
+            }
+          }
+          calendar.removeAllEvents();
+          calendar.addEventSource(events);
+        }
+      };
+    }
+    let calendar;
+  </script>
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js"
+  ></script>
+  <style>
+    [x-cloak] { display: none !important; }
+  </style>
+</body>
+</html>
+<!--Written by Muhab Elkattawy END-->

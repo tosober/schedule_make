@@ -2,14 +2,14 @@ id,title,status,time_place,campus,instructor,format,delivery,enrolled_capacity
 3297,BT 310-A - Prog. for Mobile Applications,Open,Babbio 203 | Monday/Friday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,43/60
 3320,BT 333-A - Database Management,Waitlist,Babbio 320 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Lecture,In-Person,39/39
 3347,BT 399-A - Independent Study - Research: Special Topics: Portfolio Construction Under Uncertainty,Open,Babbio 219 | Tuesday/Thursday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,,Lecture,In-Person,0/24
-3380,BT 416-A - Business Process Management,Waitlist,Babbio 122 | Wednesday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,Aleksi Aaltonen,Lecture,In-Person,60/60
+3380,BT 416-A - Business Process Management,Open,Babbio 122 | Wednesday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,Aleksi Aaltonen,Lecture,In-Person,58/60
 3409,BT 416-B - Business Process Management,Open,Babbio 321 | Wednesday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,Somayeh Moazeni,Lecture,In-Person,27/39
 3438,BT 416-LA - Business Process Management,Open,Babbio 122 | Friday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,Aleksi Aaltonen,Laboratory,In-Person,56/60
 3467,BT 416-LB - Business Process Management,Open,Babbio 321 | Friday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,Somayeh Moazeni,Laboratory,In-Person,27/39
 3496,BT 421-A - Systems Analysis and Design,Waitlist,Edwin A. Stevens 230 | Monday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Dennis Glacken,Lecture,In-Person,49/49
 3525,BT 421-B - Systems Analysis and Design,Waitlist,Babbio 320 | Wednesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Dennis Glacken,Lecture,In-Person,39/39
-3554,BT 421-C - Systems Analysis and Design,Open,Burchard 102 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Michael Frank,Lecture,In-Person,38/39
-3603,BT 466-A - Data Analytics,Open,Babbio 320 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Violet Chen,Lecture,In-Person,22/39
+3554,BT 421-C - Systems Analysis and Design,Waitlist,Burchard 102 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Michael Frank,Lecture,In-Person,39/39
+3603,BT 466-A - Data Analytics,Open,Babbio 320 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Violet Chen,Lecture,In-Person,21/39
 3632,BT 466-B - Data Analytics,Waitlist,McLean 104 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Denghui Zhang,Lecture,In-Person,49/49
 3661,BT 466-C - Data Analytics,Open,Babbio 319 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mahmoud Daneshmand,Lecture,In-Person,35/39
 3690,CE 261-A - Mechanics of Materials,Open,Babbio 104 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Khondokar Billah,Lecture,In-Person,60/64
@@ -27,12 +27,12 @@ id,title,status,time_place,campus,instructor,format,delivery,enrolled_capacity
 4040,CE 424-B - Engineering Design VIII,Open,Edwin A. Stevens 230 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Ronghuan Xu,Combination,In-Person,1/13
 4069,CE 483-A - Geotechnical Engineering,Open,Gateway South 216 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ronghuan Xu,Lecture,In-Person,52/65
 4098,CE 483-LB - Geotechnical Engineering,Closed,Edwin A. Stevens 231 | Friday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,Ronghuan Xu,Laboratory,In-Person,22/22
-4127,CE 483-LD - Geotechnical Engineering,Closed,ABS Engineering Center 301 | Friday | 8:00 AM - 9:50 AM,Hoboken - Main Campus,Ronghuan Xu,Laboratory,In-Person,22/22
-4156,CE 483-LE - Geotechnical Engineering,Open,Burchard 514 | Thursday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,Ronghuan Xu,Laboratory,In-Person,8/22
-4185,CE 484-A - Reinforced Concrete Design,Open,Edwin A. Stevens 330 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,21/50
+4127,CE 483-LD - Geotechnical Engineering,Open,ABS Engineering Center 301 | Friday | 8:00 AM - 9:50 AM,Hoboken - Main Campus,Ronghuan Xu,Laboratory,In-Person,20/22
+4156,CE 483-LE - Geotechnical Engineering,Open,Burchard 514 | Thursday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,Ronghuan Xu,Laboratory,In-Person,10/22
+4185,CE 484-A - Reinforced Concrete Design,Open,Edwin A. Stevens 330 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,22/50
 4214,CE 486-A - Structural Steel Design,Open,Gateway South 216 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Ronghuan Xu,Lecture,In-Person,19/55
 4243,CH 115-A - General Chemistry I,Open,Babbio 203 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Stephanie Polifroni,Lecture,In-Person,44/62
-4272,CH 115-B - General Chemistry I,Open,Babbio 203 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Stephanie Polifroni,Lecture,In-Person,55/62
+4272,CH 115-B - General Chemistry I,Open,Babbio 203 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Stephanie Polifroni,Lecture,In-Person,56/62
 4295,CH 115-C - General Chemistry I,Open,Babbio 203 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Lecture,In-Person,31/62
 4747,CH 118-C - General Chemistry Lab II,Open,McLean 203 | Wednesday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Faith Kim,Laboratory,In-Person,16/30
 4776,CH 118-E - General Chemistry Lab II,Closed,McLean 203 | Thursday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Faith Kim,Laboratory,In-Person,30/30
@@ -80,22 +80,22 @@ id,title,status,time_place,campus,instructor,format,delivery,enrolled_capacity
 6349,CPE 424-X1 - Engineering Design VIII,Open,Library B15 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Kevin Lu,Combination,In-Person,3/13
 6379,CPE 424-X2 - Engineering Design VIII,Open,Gateway South 216 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mishah Salman,Combination,In-Person,4/6
 6409,CPE 424-X3 - Engineering Design VIII,Closed,Gateway South 122 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Biruk Gebre,Combination,In-Person,5/5
-6438,CPE 441-A - Introduction to Wireless Systems,Open,Carnegie 316 | Monday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Tewodros Zewde,Lecture,In-Person,20/39
+6438,CPE 441-A - Introduction to Wireless Systems,Open,Carnegie 316 | Monday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Tewodros Zewde,Lecture,In-Person,18/39
 6467,CPE 442-A - Database Management Systems,Open,Gateway South 216 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Samuel Kim,Lecture,In-Person,68/92
 6496,CPE 462-A - Introduction to Image Processing & Coding,Open,Edwin A. Stevens 330 | Monday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Hong Man,Lecture,In-Person,45/49
-6525,CPE 487-A - Digital System Design,Open,Library B15 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Bernard Yett,Lecture,In-Person,25/42
+6525,CPE 487-A - Digital System Design,Open,Library B15 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Bernard Yett,Lecture,In-Person,26/42
 6554,CPE 488-A - Computer Architecture,Waitlist,Burchard 102 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Reza Peyrovian,Lecture,In-Person,35/35
 6583,CPE 490-A - Information Sys. Engineering I,Open,Howe 104 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Xiaojiang Du,Lecture,In-Person,16/28
 6612,CPE 492-A - Operating Systems,Open,McLean 105 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Ryan Tsang,Lecture,In-Person,33/59
-6641,CS 115-A - Introduction to Computer Science,Open,McLean 104 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Alex LaGrassa,Lecture,In-Person,31/49
+6641,CS 115-A - Introduction to Computer Science,Open,McLean 104 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Alex LaGrassa,Lecture,In-Person,30/49
 6670,CS 115-LA - Introduction to Computer Science,Open,Edwin A. Stevens 130 | Thursday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Alex LaGrassa,Laboratory,In-Person,13/25
-6699,CS 115-LB - Introduction to Computer Science,Open,Edwin A. Stevens 130 | Thursday | 12:30 PM - 2:20 PM,Hoboken - Main Campus,Alex LaGrassa,Laboratory,In-Person,18/25
+6699,CS 115-LB - Introduction to Computer Science,Open,Edwin A. Stevens 130 | Thursday | 12:30 PM - 2:20 PM,Hoboken - Main Campus,Alex LaGrassa,Laboratory,In-Person,17/25
 6728,CS 135-A - Discrete Structures,Open,McLean 105 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Sandeep Bhatt,Lecture,In-Person,21/59
 6757,CS 135-B - Discrete Structures,Closed,McLean 105 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,59/59
-6786,CS 135-C - Discrete Structures,Open,McLean 105 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Sandeep Bhatt,Lecture,In-Person,54/59
+6786,CS 135-C - Discrete Structures,Open,McLean 105 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Sandeep Bhatt,Lecture,In-Person,55/59
 6815,CS 135-LA - Discrete Structures,Open,Babbio 219 | Tuesday | 12:30 PM - 2:20 PM,Hoboken - Main Campus,Sandeep Bhatt,Laboratory,In-Person,21/32
 6844,CS 135-LB - Discrete Structures,Closed,McLean 211 | Tuesday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Sandeep Bhatt,Laboratory,In-Person,32/32
-6873,CS 135-LC - Discrete Structures,Open,Burchard 715 | Tuesday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,Sandeep Bhatt,Laboratory,In-Person,21/31
+6873,CS 135-LC - Discrete Structures,Open,Burchard 715 | Tuesday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,Sandeep Bhatt,Laboratory,In-Person,22/31
 6902,CS 135-LD - Discrete Structures,Open,Babbio 210 | Tuesday | 12:30 PM - 2:20 PM,Hoboken - Main Campus,Sandeep Bhatt,Laboratory,In-Person,1/31
 6931,CS 135-LE - Discrete Structures,Closed,Babbio 220 | Tuesday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Jacek Ossowski,Laboratory,In-Person,32/32
 6960,CS 135-LF - Discrete Structures,Open,Edwin A. Stevens 329 | Tuesday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,Jacek Ossowski,Laboratory,In-Person,27/31
@@ -116,7 +116,7 @@ id,title,status,time_place,campus,instructor,format,delivery,enrolled_capacity
 7395,CS 284-RL - Data Structures,Open,Burchard 714 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Eric Koskinen,Recitation,In-Person,8/30
 7424,CS 284-RM - Data Structures,Open,Burchard 715 | Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,William Hendrix,Recitation,In-Person,2/30
 7453,CS 284-RN - Data Structures,Open,Burchard 715 | Friday | 4:00 PM - 4:50 PM,Hoboken - Main Campus,William Hendrix,Recitation,In-Person,2/32
-7482,CS 334-A - Theory of Computation,Closed,Gateway South 025 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,31/30
+7482,CS 334-A - Theory of Computation,Closed,Burchard 103 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,30/30
 7511,CS 346-A - Web Programming,Open,Burchard 103 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Patrick Hill,Lecture,In-Person,36/59
 7540,CS 347-A - Software Development Process,Open,Gateway North 103 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Reza Peyrovian,Lecture,In-Person,52/59
 7569,CS 382-B - Computer Architecture and Organization,Open,Gateway South 024 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Xiaodong Yu,Lecture,In-Person,11/25
@@ -128,7 +128,7 @@ id,title,status,time_place,campus,instructor,format,delivery,enrolled_capacity
 7743,CS 392-B - Systems Programming,Open,Peirce 120 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Shudong Hao,Lecture,In-Person,19/55
 7772,CS 392-C - Systems Programming,Waitlist,Peirce 120 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Shudong Hao,Lecture,In-Person,55/55
 7801,CS 392-D - Systems Programming,Open,Peirce 120 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Shudong Hao,Lecture,In-Person,43/55
-7831,CS 424-A - Senior Design II,Open,Kidde 228 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Patrick Hill,Lecture,In-Person,159/180
+7831,CS 424-A - Senior Design II,Open,Kidde 228 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Patrick Hill,Lecture,In-Person,158/180
 7861,CS 424-X1 - Senior Design II,Closed,Library B15 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Kevin Lu,Lecture,In-Person,3/3
 7891,CS 424-X2 - Senior Design II,Open,Gateway South 216 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mishah Salman,Lecture,In-Person,1/3
 7921,CS 426-A - Cybersecurity Capstone II,Open,Kidde 228 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Patrick Hill,Lecture,In-Person,13/20
@@ -153,426 +153,421 @@ id,title,status,time_place,campus,instructor,format,delivery,enrolled_capacity
 9380,EN 377-A - Intro to Environ. Eng. Sys.,Open,Gateway North 213 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Tao Ye,Lecture,In-Person,10/20
 9409,EN 379-A - Environmental Engineering Lab,Open,Edwin A. Stevens 130 | Tuesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Tao Ye,Laboratory,In-Person,12/20
 9439,EN 424-A - Engineering Design VIII,Open,Morton 101 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Tsan-Liang Su,Combination,In-Person,9/18
-9463,ENGR 111-A - Introduction to Engineering Design & Systems Thinking,Open,Howe 303 (Fielding) | Tuesday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,,Combination,In-Person,13/45
-9496,ENGR 122-A - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Monday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,8/47
-9525,ENGR 122-B - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Monday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,45/47
+9463,ENGR 111-A - Introduction to Engineering Design & Systems Thinking,Open,Howe 303 (Fielding) | Tuesday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,,Combination,In-Person,13/20
+9496,ENGR 122-A - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Monday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,7/47
+9525,ENGR 122-B - Field Sust Sys Sens,Waitlist,Edwin A. Stevens 011 | Monday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,45/45
 9554,ENGR 122-C - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Monday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,47/47
-9583,ENGR 122-D - Field Sust Sys Sens,Waitlist,Edwin A. Stevens 011 | Monday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,47/47
+9583,ENGR 122-D - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Monday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,47/47
 9612,ENGR 122-E - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Tuesday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,26/47
-9641,ENGR 122-F - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Tuesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,46/47
+9641,ENGR 122-F - Field Sust Sys Sens,Waitlist,Edwin A. Stevens 011 | Tuesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,46/46
 9670,ENGR 122-G - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Tuesday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,47/47
-9699,ENGR 122-H - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Tuesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Anthony Shupenko,Combination,In-Person,44/47
-9728,ENGR 122-I - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Wednesday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,21/47
-9757,ENGR 122-J - Field Sust Sys Sens,Waitlist,Edwin A. Stevens 011 | Wednesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Anthony Shupenko,Combination,In-Person,39/39
+9699,ENGR 122-H - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Tuesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Anthony Shupenko,Combination,In-Person,46/45
+9728,ENGR 122-I - Field Sust Sys Sens,Open,Edwin A. Stevens 011 | Wednesday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,21/39
+9757,ENGR 122-J - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Wednesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Anthony Shupenko,Combination,In-Person,39/39
 9786,ENGR 122-L - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Thursday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,47/47
-9815,ENGR 122-M - Field Sust Sys Sens,Waitlist,Edwin A. Stevens 011 | Thursday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,45/45
+9815,ENGR 122-M - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Thursday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Anthony Russo,Combination,In-Person,45/45
 9844,ENGR 122-N - Field Sust Sys Sens,Closed,Edwin A. Stevens 011 | Thursday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Chang Beom Joo,Combination,In-Person,45/45
-9873,ENGR 122-O - Field Sustainable Systems with Sensors,Open,Edwin A. Stevens 011 | Friday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Anthony Shupenko,Combination,In-Person,0/45
-9902,ENGR 122-P - Field Sustainable Systems with Sensors,Open,Edwin A. Stevens 011 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Anthony Shupenko,Combination,In-Person,44/45
-9931,ENGR 201-A - Machine Shop Applications of Engineering Design,Waitlist,ABS Engineering Center 104 | Tuesday | 4:00 PM - 5:50 PM,Hoboken - Main Campus,Paul McClelland,Laboratory,In-Person,12/12
-9955,ENGR 211-A - Statics and Introduction to Engineering Mechanics,Open,Burchard 104 | Monday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,,Combination,In-Person,28/36
-9983,ENGR 211-B - Statics and Introduction to Engineering Mechanics,Open,Gateway South 024 | Monday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,,Combination,In-Person,24/36
-10524,ENGR 212-LO - Design of Data Acquisition Systems,Closed,Burchard 109 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,,Laboratory,In-Person,36/36
-10551,ENGR 234-A - Thermodynamics,Open,Gateway North 103 | Monday/Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Lecture,In-Person,59/72
-10578,ENGR 234-B - Thermodynamics,Open,Gateway North 103 | Monday/Wednesday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Lecture,In-Person,54/72
-10605,ENGR 234-C - Thermodynamics,Open,Gateway North 103 | Monday/Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Lecture,In-Person,67/72
-10632,ENGR 234-RA - Thermodynamics,Closed,Gateway South 024 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/36
-10659,ENGR 234-RB - Thermodynamics,Open,Babbio 319 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,23/39
-10686,ENGR 234-RC - Thermodynamics,Open,Burchard 104 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/36
-10713,ENGR 234-RD - Thermodynamics,Open,Carnegie 315 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,32/36
-10740,ENGR 234-RE - Thermodynamics,Open,Morton 103 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,34/36
-10767,ENGR 234-RF - Thermodynamics,Open,Burchard 104 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,33/36
-10800,ENGR 241-A - Prob & Stats with Data Sci Apps,Closed,Edwin A. Stevens 222 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,72/72
-10829,ENGR 241-B - Prob & Stats with Data Sci Apps,Open,Edwin A. Stevens 222 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,70/72
-10858,ENGR 241-C - Prob & Stats with Data Sci Apps,Open,Edwin A. Stevens 222 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,60/72
-10887,ENGR 241-D - Prob & Stats with Data Sci Apps,Open,Gateway North 103 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,65/72
-10916,ENGR 241-RA - Prob & Stats with Data Sci Apps,Closed,Burchard 104 | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
-10945,ENGR 241-RB - Prob & Stats with Data Sci Apps,Closed,Burchard 104 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
-10974,ENGR 241-RC - Prob & Stats with Data Sci Apps,Closed,Burchard 104 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
-11003,ENGR 241-RD - Prob & Stats with Data Sci Apps,Closed,Burchard 102 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
-11032,ENGR 241-RE - Prob & Stats with Data Sci Apps,Open,Gateway South 024 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,33/36
-11061,ENGR 241-RF - Prob & Stats with Data Sci Apps,Open,Morton 103 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,19/36
-11084,ENGR 241-RG - Prob & Stats with Data Sci Apps,Open,Gateway South 024 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/36
-11111,ENGR 241-RH - Prob & Stats with Data Sci Apps,Closed,Gateway South 024 | Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/36
-11928,FIN 321-A - Corporate Finance,Waitlist,Burchard 102 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ping Wang,Lecture,In-Person,35/35
-11957,FIN 321-C - Corporate Finance,Open,Howe 303 (Fielding) | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Mathias Awuni,Lecture,In-Person,16/39
-11986,FIN 321-D - Corporate Finance,Open,Gateway South 021 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Chuyi Sun,Lecture,In-Person,36/39
-12009,FIN 425-A - Portfolio Management,Open,Burchard 102 | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,,Lecture,In-Person,43/45
-12036,FIN 425-B - Portfolio Management,Closed,Burchard 102 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Lecture,In-Person,40/40
-12069,FIN 440-A - Money  Banking and Financial Institutions,Closed,Babbio 321 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Majeed Simaan,Lecture,In-Person,39/39
-12098,FIN 442-A - Fixed Income Analysis,Waitlist,Gateway South 021 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Chuyi Sun,Lecture,In-Person,39/39
-12127,FIN 442-B - Fixed Income Analysis,Waitlist,Babbio 319 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Stefano Bonini,Lecture,In-Person,39/39
-12156,FIN 442-C - Fixed Income Analysis,Open,McLean 105 | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Chuyi Sun,Lecture,In-Person,6/39
-12185,HAR 114-A - Introduction To Photography,Waitlist,Morton 210 | Thursday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Allyson Packer,Lecture,In-Person,16/16
-12214,HAR 115-A - Foundations 4D,Closed,Morton 201 | Wednesday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Christopher Manzione,Lecture,In-Person,16/16
-12243,HAR 124-A - Creativity in Context,Open,Morton 203 | Friday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Allyson Packer,Lecture,In-Person,10/16
-12272,HAR 226-A - Moving Image: In Space,Closed,Morton 201 | Friday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,16/16
-12301,HAR 250-A - Designing with Data,Open,Morton 210 | Wednesday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Jeff Thompson,Lecture,In-Person,3/16
-12330,HAR 280-A - Modern Art History and Theory,Open,Gateway South 123 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Diana Bush,Lecture,In-Person,17/20
-12359,HAR 340-A - Design II,Open,Morton 210 | Monday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Nancy Nowacek,Lecture,In-Person,11/12
-12388,HAR 342-A - Motion Graphics,Open,Morton 201 | Monday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Christopher Manzione,Lecture,In-Person,13/16
-12417,HAR 360-A - Game Design II,Closed,Morton 201 | Thursday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,12/12
-12446,HAR 371-A - Creative Programming II,Open,Morton 210 | Thursday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Jeff Thompson,Lecture,In-Person,2/12
-12475,HAR 380-A - Media Culture and Theory,Waitlist,Babbio 202 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Diana Bush,Lecture,In-Person,18/18
-12504,HAR 385-A - Contemporary Art,Waitlist,Gateway South 123 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Diana Bush,Lecture,In-Person,21/20
-12533,HAR 396-A - Creative Studio II,Open,Morton 203 | Thursday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Nancy Nowacek,Studio,In-Person,13/16
-12562,HAR 425-A - Moving Image: Advanced Projects,Open,Morton 201 | Tuesday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Christopher Manzione,Lecture,In-Person,8/16
-12591,HAR 440-A - Design III,Open,Morton 210 | Monday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Nancy Nowacek,Lecture,In-Person,2/4
-12620,HAR 460-A - Game Design III,Closed,Morton 201 | Thursday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,4/4
-12649,HAR 471-A - Creative Programming III,Open,Morton 210 | Thursday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Jeff Thompson,Lecture,In-Person,1/4
-12678,HAR 495-A - Special Topics in Art and Technology,Open,Morton 201 | Friday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,10/16
-12707,HAR 499-A - Capstone II,Open,Morton 203 | Friday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Allyson Packer,Lecture,In-Person,10/16
-12736,HASS 103-A - Writing and Communications Colloquium,Open,Library B16 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,12/20
-12765,HASS 105-A - Knowledge  Nature  Culture,Closed,Morton 205 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,22/22
-12794,HASS 105-A1 - Knowledge  Nature  Culture,Closed,Peirce 220 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,22/22
-12823,HASS 105-A2 - Knowledge  Nature  Culture,Closed,Babbio 304 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,22/22
-12852,HASS 105-A3 - Knowledge  Nature  Culture,Closed,Morton 105 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,23/22
-12881,HASS 105-A4 - Knowledge  Nature  Culture,Closed,North Building 104 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,22/22
-12910,HASS 105-A5 - Knowledge  Nature  Culture,Closed,Babbio 310 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,22/22
-12939,HASS 105-A6 - Knowledge  Nature  Culture,Closed,Edwin A. Stevens 229A | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,23/22
-12968,HASS 105-A7 - Knowledge  Nature  Culture,Closed,Burchard 430 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,22/22
-12997,HASS 105-A8 - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
-13026,HASS 105-A9 - Knowledge  Nature  Culture,Closed,Peirce 218 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
-13055,HASS 105-B - Knowledge  Nature  Culture,Closed,Gateway North 213 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
-13084,HASS 105-B1 - Knowledge  Nature  Culture,Closed,Peirce 218 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
-13113,HASS 105-B2 - Knowledge  Nature  Culture,Closed,Peirce 218 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,22/22
-13142,HASS 105-B3 - Knowledge  Nature  Culture,Closed,Gateway North 213 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,22/22
-13171,HASS 105-B4 - Knowledge  Nature  Culture,Closed,Howe 104 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,22/22
-13200,HASS 105-B5 - Knowledge  Nature  Culture,Closed,Babbio 210 | Tuesday/Thursday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Virginia Conn,Lecture,In-Person,22/22
-13229,HASS 105-B6 - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Virginia Conn,Lecture,In-Person,22/22
-13258,HASS 105-B7 - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Virginia Conn,Lecture,In-Person,23/22
-13287,HASS 105-B8 - Knowledge  Nature  Culture,Closed,Babbio 310 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,23/22
-13316,HASS 105-B9 - Knowledge  Nature  Culture,Closed,Gateway North 213 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,22/22
-13345,HASS 105-C - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,22/22
-13374,HASS 105-C1 - Knowledge  Nature  Culture,Closed,Gateway South 025 | Wednesday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Michelle Burke,Lecture,In-Person,22/22
-13403,HASS 105-D - Knowledge  Nature  Culture,Closed,Burchard 714 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Michelle Burke,Lecture,In-Person,22/22
-13432,HASS 105-E - Knowledge  Nature  Culture,Closed,Altorfer 501 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Michelle Burke,Lecture,In-Person,22/22
-13461,HASS 105-F - Knowledge  Nature  Culture,Closed,Howe 104 | Monday/Wednesday/Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,22/22
-13490,HASS 105-G - Knowledge  Nature  Culture,Closed,Babbio 221 | Monday/Wednesday/Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,22/22
-13519,HASS 105-H - Knowledge  Nature  Culture,Closed,Babbio 219 | Monday/Wednesday/Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,23/22
-13548,HASS 105-I - Knowledge  Nature  Culture,Closed,Gateway South 121 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Daniela Weiner,Lecture,In-Person,22/22
-13577,HASS 105-J - Knowledge  Nature  Culture,Closed,Altorfer 501 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Daniela Weiner,Lecture,In-Person,22/22
-13606,HASS 105-K - Knowledge  Nature  Culture,Closed,Edwin A. Stevens 229A | Wednesday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,23/22
-13635,HASS 105-L - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,22/22
-13664,HASS 105-M - Knowledge  Nature  Culture,Open,ABS Engineering Center 301 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,13/22
-13693,HASS 105-N - Knowledge  Nature  Culture,Closed,Babbio 304 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Sean Cashbaugh,Lecture,In-Person,22/22
-13722,HASS 105-O - Knowledge  Nature  Culture,Closed,Morton 105 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Robin Hammerman,Lecture,In-Person,22/22
-13751,HASS 105-P - Knowledge  Nature  Culture,Closed,Burchard 714 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Robin Hammerman,Lecture,In-Person,22/22
-13780,HASS 105-Q - Knowledge  Nature  Culture,Closed,Edwin A. Stevens 231 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Jason Vredenburg,Lecture,In-Person,22/22
-13809,HASS 105-R - Knowledge  Nature  Culture,Closed,Gateway North 213 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Jason Vredenburg,Lecture,In-Person,22/22
-13838,HASS 105-T - Knowledge  Nature  Culture,Closed,Gateway South 025 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,John Horgan,Lecture,In-Person,22/22
-13867,HASS 105-U - Knowledge  Nature  Culture,Closed,Morton 105 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,John Horgan,Lecture,In-Person,22/22
-13896,HASS 105-V - Knowledge  Nature  Culture,Closed,North Building 103 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Jennifer McBryan,Lecture,In-Person,22/22
-13925,HASS 105-W - Knowledge  Nature  Culture,Closed,Howe 104 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Jennifer McBryan,Lecture,In-Person,22/22
-13954,HASS 105-X - Knowledge  Nature  Culture,Closed,Babbio 221 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Billy Middleton,Lecture,In-Person,22/22
-13983,HASS 105-Y - Knowledge  Nature  Culture,Closed,Library B16 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Billy Middleton,Lecture,In-Person,23/22
-14012,HASS 105-Z - Knowledge  Nature  Culture,Closed,Babbio 220 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Lindsey Swindall,Lecture,In-Person,22/22
-14802,HLI 330-A - Classical Mythology,Waitlist,Babbio 202 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,18/18
-14831,HLI 331-A - Shakespeare,Waitlist,Babbio 202 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Anthony Pennino,Lecture,In-Person,18/18
-14860,HLI 336-A - The Short Story,Open,Morton 324 | Thursday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,16/20
-14889,HLI 341-A - 19th Century Engl. Lit: Romanticism,Waitlist,North Building 103 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Robin Hammerman,Lecture,In-Person,20/20
-14918,HLI 476-A - Contemp. Cult: Lit & Film 1950-Present,Waitlist,Morton 324 | Thursday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Billy Middleton,Lecture,In-Person,20/20
-14947,HMU 102-A - History of European Music II,Open,Kidde 350 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Aysegul Durakoglu,Lecture,In-Person,19/20
-14976,HMU 195-A - Hist of Electronic & Experimental Music,Waitlist,Kidde 390 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Mario Diaz de Leon,Lecture,In-Person,18/18
-15005,HMU 199-A - Creative Collaboration I,Closed,Kidde 350 | Monday | 12:30 PM - 3:00 PM,Hoboken - Main Campus,Rosana Cabán,Studio,In-Person,20/20
-15034,HMU 202-A - Music Theory II,Open,Kidde 390 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Michael Zavorskas,Lecture,In-Person,14/18
-15063,HMU 203-A - Ear Training,Open,Kidde 390 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Michael Zavorskas,Lecture,In-Person,9/12
-15092,HMU 221-A - Keyboard Studies II,Closed,Kidde 360 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Aysegul Durakoglu,Lecture,In-Person,12/12
-15121,HMU 221-B - Keyboard Studies II,Open,Kidde 360 | Monday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Junghyun Kim,Lecture,In-Person,7/12
-15150,HMU 232-EV - Sound Recording II,Open,Kidde 350 | Tuesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Rosana Cabán,Lecture,In-Person,17/18
-15179,HMU 265-A - Programming in Max,Open,Kidde 390 | Monday | 12:30 PM - 3:00 PM,Hoboken - Main Campus,Teresa Nakra,Studio,In-Person,14/18
-15208,HMU 299-A - Creative Collaboration II,Open,Kidde 390 | Friday | 11:00 AM - 1:30 PM,Hoboken - Main Campus,Michael Zavorskas,Studio,In-Person,11/12
-15237,HMU 301-EV - Communication Practices,Open,Morton 324 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Mario Diaz de Leon,Seminar,In-Person,19/25
-15266,HMU 334-A - Sound Recording IV,Closed,Kidde 350 | Thursday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Michael Flannery,Lecture,In-Person,11/10
-15295,HMU 350-A - Music of Eastern Mediterranean,Waitlist,Edwin A. Stevens 229A | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Aysegul Durakoglu,Lecture,In-Person,16/16
-15324,HMU 399-A - Creative Collaboration III,Open,Kidde 350 | Friday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Michael Flannery,Studio,In-Person,18/24
-15353,HMU 404-A - Electronic Dance Music Production,Closed,Kidde 390 | Wednesday | 11:00 AM - 1:30 PM,Hoboken - Main Campus,Mario Diaz de Leon,Lecture,In-Person,10/10
-15382,HMU 405-A - Advanced Topics in Electronic Music,Closed,Kidde 350 | Tuesday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Rosana Cabán,Lecture,In-Person,11/10
-15411,HMU 406-A - Audio Post Production,Closed,Kidde 370 | Friday | 12:30 PM - 3:00 PM,Hoboken - Main Campus,Michael Flannery,Lecture,In-Person,10/10
-15440,HMU 451-EV - Music Business II,Open,Kidde 350 | Thursday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Michael Guerriero,Lecture,In-Person,12/20
-16248,HQSS 352-A - Cognitive Neuroscience,Closed,Morton 324 | Tuesday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Anurag Rimzhim,Lecture,In-Person,16/16
-16277,HQSS 361-A - The U.S. Congress,Waitlist,Morton 324 | Thursday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,Michael Kowal,Lecture,In-Person,16/16
-16306,HQSS 363-A - Judicial Process,Open,Babbio 202 | Monday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Lindsey Cormack,Lecture,In-Person,14/16
-16335,HQSS 364-A - Public Opinion,Waitlist,Morton 324 | Monday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,Kristyn Karl,Lecture,In-Person,16/16
-16364,HQSS 370-A - Data Storytelling,Closed,Gateway South 024 | Monday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Patrick Chester,Lecture,In-Person,10/10
-16393,HQSS 375-A - Authoritarian Politics,Waitlist,Morton 324 | Wednesday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,Patrick Chester,Lecture,In-Person,16/16
-16422,HQSS 375-B - Authoritarian Politics,Open,Morton 324 | Monday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,Patrick Chester,Lecture,In-Person,4/16
-16451,HQSS 458-A - Sociology of Science and Technology,Waitlist,North Building 104 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Yu Tao,Lecture,In-Person,16/16
-16480,HSSC 131-A - Introduction to Anthropology,Closed,Edwin A. Stevens 229A | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Theresa Macphail,Lecture,In-Person,16/16
-16509,HSSC 311-A - Crime and Society,Closed,Edwin A. Stevens 329 | Friday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,KyungTek Chun,Lecture,In-Person,17/16
-16538,HSSC 366-A - Political Theory,Waitlist,Morton 101 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,16/16
-16567,HSSC 371-A - Computers and Society,Closed,Library B16 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Katheryn Detwiler,Lecture,In-Person,20/20
-16596,HSSC 371-B - Computers and Society,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Katheryn Detwiler,Lecture,In-Person,20/20
-16625,HSSC 371-C - Computers and Society,Open,Peirce 220 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,13/20
-16654,HSSC 371-D - Computers and Society,Closed,Babbio 310 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,20/20
-16683,HSSC 371-E - Computers and Society,Closed,Peirce 216 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,20/20
-16712,HSSC 375-A - History of Psychology,Open,Altorfer 501 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Brigida Hernandez,Lecture,In-Person,17/20
-16741,HSSC 478-A - Psychology of Gender,Closed,Morton 101 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Susan Schept,Lecture,In-Person,18/18
-16770,HST 120-A - Intro to Sci. & Tech. Studies,Waitlist,Edwin A. Stevens 231 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Amber Benezra,Lecture,In-Person,20/20
-16799,HST 120-B - Intro to Sci. & Tech. Studies,Waitlist,Babbio 319 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Amber Benezra,Lecture,In-Person,20/20
-16828,HST 160-A - Intro to Science Communication,Waitlist,Morton 105 | Wednesday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Kristyn Karl,Lecture,In-Person,20/20
-16857,HST 160-B - Intro to Science Communication,Waitlist,Gateway South 121 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Kristyn Karl,Lecture,In-Person,20/20
-16886,HST 250-EV - Medical Humanities,Waitlist,Morton 324 | Tuesday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,20/20
-16915,HST 301-A - Research Design and Methods,Open,Morton 324 | Friday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,Lindsey Cormack,Lecture,In-Person,7/16
-16944,HST 320-A - Science and Media,Closed,Babbio 220 | Tuesday/Thursday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Sandeep Mertia,Lecture,In-Person,20/20
-16973,HST 325-A - Visualizing Society,Open,Morton 324 | Tuesday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,12/20
-17002,HST 340-A - Global Public Health,Waitlist,Morton 324 | Thursday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Theresa Macphail,Lecture,In-Person,20/20
-17031,HST 360-A - Humans and the Environment,Open,Altorfer 501 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Samantha Muka,Lecture,In-Person,15/20
-17060,HST 370-A - Biology and Society,Open,Peirce 220 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Samantha Muka,Lecture,In-Person,13/20
-17089,HST 381-A - A.I. and Society,Waitlist,Howe 104 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Sandeep Mertia,Lecture,In-Person,20/20
-17118,HST 401-A - Seminar in Science Writing,Open,Peirce 216 | Thursday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,John Horgan,Lecture,In-Person,12/16
-17147,HST 404-A - Computing and Capitalism,Waitlist,North Building 104 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Katheryn Detwiler,Lecture,In-Person,20/20
-17176,IDE 105-A - Launchpad First-Year Entrepreneurial Thinking,Open,Edwin A. Stevens 329 | Friday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,21/35
-17205,IDE 105-B - Launchpad First-Year Entrepreneurial Thinking,Open,Carnegie 315 | Friday | 1:00 PM - 2:50 PM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,44/45
-17234,IDE 315-A - Entrepreneurship Experience II,Open,Edwin A. Stevens 130 | Friday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,22/25
-17263,IDE 402-A1 - Senior Innovation: Venture Planning and Pitch,Open,Burchard 103 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Ryan Ona,Lecture,In-Person,30/39
-17292,IDE 402-A2 - Senior Innovation: Venture Planning and Pitch,Open,Babbio 320 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Martin Cohen,Lecture,In-Person,38/42
-17321,IDE 402-A3 - Senior Innovation: Venture Planning and Pitch,Waitlist,Babbio 321 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,39/39
-17350,IDE 402-A4 - Senior Innovation: Venture Planning and Pitch,Open,Burchard 102 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Joseph Papa,Lecture,In-Person,38/48
-17379,IDE 402-B1 - Senior Innovation: Venture Planning and Pitch,Open,Babbio 320 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Martin Cohen,Lecture,In-Person,33/42
-17402,IDE 402-B2 - Senior Innovation: Venture Planning and Pitch,Open,McLean 104 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Lecture,In-Person,51/54
-17435,IDE 402-B3 - Senior Innovation: Venture Planning and Pitch,Open,Howe 303 (Fielding) | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Maryam Daryabegi,Lecture,In-Person,43/48
-17464,IDE 402-B4 - Senior Innovation: Venture Planning and Pitch,Open,Edwin A. Stevens 330 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,48/54
-17493,IDE 402-B5 - Senior Innovation: Venture Planning and Pitch,Waitlist,McLean 211 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Joseph Papa,Lecture,In-Person,44/44
-17516,IDE 402-C1 - Senior Innovation: Venture Planning and Pitch,Open,Gateway South 021 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Lecture,In-Person,27/39
-17549,IDE 402-C2 - Senior Innovation: Venture Planning and Pitch,Open,Morton 103 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Maryam Daryabegi,Lecture,In-Person,18/39
-17572,IDE 402-D1 - Senior Innovation: Venture Planning and Pitch,Open,Carnegie 315 | Friday | 5:00 PM - 5:50 PM,Hoboken - Main Campus,,Lecture,In-Person,0/45
-17599,IDE 402-E1 - Senior Innovation: Venture Planning and Pitch,Open,Burchard 102 | Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,,Lecture,In-Person,41/45
-17632,IDE 412-A - Launchpad Senior Experience II: Fundraising  Investing  and Pitching,Open,Gateway South 123 | Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,4/20
-17661,ISE 225-A - Data Infrastructures,Open,Edwin A. Stevens 229 | Tuesday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Suleyman Vural,Lecture,In-Person,15/30
-17691,ISE 322-A - Engineering Design VI,Open,ABS Engineering Center 301 | Monday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,Ali Yassine,Combination,In-Person,9/15
-17720,ISE 345-A - Modeling and Simulation,Open,Babbio 219 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Nafiseh Ghorbani Renani,Lecture,In-Person,17/30
-17749,ISE 357-A - Elements of Operations Research,Open,Babbio 310 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Teresa Zigh,Lecture,In-Person,17/30
-17779,ISE 424-A - Engineering Design VIII,Open,Burchard 103 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Hao Chen,Combination,In-Person,4/10
-17809,ISE 424-X2 - Engineering Design VIII,Closed,Gateway South 216 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mishah Salman,Combination,In-Person,1/1
-17839,ISE 424-X3 - Engineering Design VIII,Closed,Gateway South 122 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Biruk Gebre,Combination,In-Person,1/1
-17869,ISE 424-X9 - Engineering Design VIII,Open,McLean 414 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,David Darian Muresan,Combination,In-Person,0/1
-17892,ISE 490-A - Data-Mining and Applied Machine Learning,Open,Gateway South 025 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Lecture,In-Person,27/30
-17919,LCH 101-A - Beginning Chinese I,Open,Peirce 216 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Lecture,In-Person,10/15
-17946,LCH 102-A - Beginning Chinese II,Open,Babbio 202 | Monday/Wednesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Lecture,In-Person,5/15
-17973,LFR 101-A - Beginning French I,Open,Peirce 220 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Lecture,In-Person,8/15
-18000,LFR 101-B - Beginning French I,Open,Morton 101 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Lecture,In-Person,10/15
-18033,LSP 101-A - Beginning Spanish I,Open,Edwin A. Stevens 231 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,17/18
-18062,LSP 101-B - Beginning Spanish I,Open,North Building 103 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,19/20
-18091,LSP 102-A - Beginning Spanish II,Open,Babbio 304 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,11/15
-18120,LSP 305-A - Latin American Lit/Culture,Open,Babbio 304 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,6/16
-18143,LTL 101-A - Beginning Italian 1,Open,Peirce 220 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,,Lecture,In-Person,7/15
-18176,MA 112-A - Calculus II for Business and Liberal Arts,Open,Gateway North 204 | Monday/Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,58/70
-18205,MA 112-B - Calculus II for Business and Liberal Arts,Open,Burchard 103 | Monday/Wednesday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,48/60
-18234,MA 112-C - Calculus II for Business and Liberal Arts,Open,Burchard 111 | Monday/Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,66/70
-18257,MA 112-RA - Calculus II for Business and Liberal Arts,Closed,Burchard 715 | Thursday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,35/35
-18284,MA 112-RB - Calculus II for Business and Liberal Arts,Open,Burchard 104 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,25/35
-18311,MA 112-RC - Calculus II for Business and Liberal Arts,Open,Burchard 104 | Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,7/35
-18338,MA 112-RD - Calculus II for Business and Liberal Arts,Closed,Burchard 104 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/35
-18365,MA 112-RF - Calculus II for Business and Liberal Arts,Closed,Edwin A. Stevens 329 | Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/35
-18392,MA 112-RG - Calculus II for Business and Liberal Arts,Closed,Burchard 104 | Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/35
-19068,MA 125-B - Vectors and Matrices (First Half),Open,Burchard 103 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Yi Li,Lecture,In-Person,44/60
-19097,MA 125-C - Vectors and Matrices (First Half),Closed,North Building 105 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Paul Schwartz,Lecture,In-Person,54/54
-19126,MA 125-D - Vectors and Matrices (First Half),Closed,McLean 105 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Alexander Taam,Lecture,In-Person,59/59
-19155,MA 125-E - Vectors and Matrices (First Half),Open,Burchard 111 | Monday/Wednesday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Paul Schwartz,Lecture,In-Person,63/65
-19184,MA 125-F - Vectors and Matrices (First Half),Closed,Burchard 111 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Jan Cannizzo,Lecture,In-Person,70/70
-19213,MA 125-G - Vectors and Matrices (First Half),Open,Gateway North 204 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Yi Li,Lecture,In-Person,55/65
-19242,MA 125-H - Vectors and Matrices (First Half),Open,Gateway South 216 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Jan Cannizzo,Lecture,In-Person,64/65
-20439,MA 134-A - Discrete Mathematics,Open,Babbio 104 | Monday/Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Alexander Ushakov,Lecture,In-Person,80/81
-20468,MA 134-RA - Discrete Mathematics,Open,Babbio 104 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Alexander Ushakov,Recitation,In-Person,80/81
-20497,MA 188-A - Seminar in Math Sciences,Open,Babbio 220 | Tuesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Upendra Prasad,Seminar,In-Person,8/20
-20526,MA 221-A - Differential Equations,Open,Kidde 228 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,68/70
-20555,MA 221-B - Differential Equations,Open,Babbio 104 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,61/70
-20584,MA 221-C - Differential Equations,Open,Kidde 228 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,65/70
-20613,MA 221-D - Differential Equations,Open,Burchard 103 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Pavel Dubovski,Lecture,In-Person,33/60
-20636,MA 221-RA - Differential Equations,Closed,Babbio 219 | Tuesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-20663,MA 221-RB - Differential Equations,Closed,Babbio 210 | Tuesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,32/32
-20690,MA 221-RC - Differential Equations,Closed,Babbio 210 | Tuesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-20717,MA 221-RD - Differential Equations,Closed,Peirce 218 | Tuesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-20744,MA 221-RE - Differential Equations,Open,Babbio 221 | Tuesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,29/30
-20771,MA 221-RF - Differential Equations,Open,North Building 102 | Tuesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,16/30
-20798,MA 221-RG - Differential Equations,Closed,Burchard 714 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-20825,MA 221-RI - Differential Equations,Closed,Edwin A. Stevens 229 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-20858,MA 222-A - Probability & Statistics,Open,Babbio 203 | Monday/Wednesday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Laurence Russ,Lecture,In-Person,24/60
-20887,MA 222-RA - Probability & Statistics,Open,Babbio 203 | Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Laurence Russ,Recitation,In-Person,24/60
-20916,MA 223-A - Introduction to Probability,Open,North Building 105 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Hong Do,Lecture,In-Person,24/50
-20945,MA 223-B - Introduction to Probability,Open,Burchard 103 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Hong Do,Lecture,In-Person,17/60
-20974,MA 225-A - Infinite Series (First Half),Open,Burchard 111 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,100/105
-21003,MA 225-B - Infinite Series (First Half),Closed,Burchard 111 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,60/60
-21032,MA 225-C - Infinite Series (First Half),Open,Edwin A. Stevens 222 | Monday/Wednesday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,62/80
-21055,MA 225-RA - Infinite Series (First Half),Open,Babbio 319 | Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,41/42
-21082,MA 225-RB - Infinite Series (First Half),Open,Babbio 319 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,39/40
-21109,MA 225-RC - Infinite Series (First Half),Open,North Building 102 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,31/33
-21136,MA 225-RD - Infinite Series (First Half),Closed,Morton 103 | Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,40/40
-21163,MA 225-RE - Infinite Series (First Half),Open,Babbio 320 | Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,38/40
-21190,MA 225-RF - Infinite Series (First Half),Open,Burchard 104 | Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,,Recitation,In-Person,33/37
-21223,MA 226-AA - Multivariable Calculus II (Second Half),Open,Burchard 111 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,100/105
-21252,MA 226-BB - Multivariable Calculus II (Second Half),Closed,Burchard 111 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,62/60
-21281,MA 226-CC - Multivariable Calculus II (Second Half),Open,Edwin A. Stevens 222 | Monday/Wednesday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,63/80
-21304,MA 226-RAA - Multivariable Calculus II (Second Half),Open,Babbio 319 | Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,41/42
-21331,MA 226-RBB - Multivariable Calculus II (Second Half),Closed,Babbio 319 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,41/40
-21358,MA 226-RCC - Multivariable Calculus II (Second Half),Open,North Building 102 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,32/33
-21385,MA 226-RDD - Multivariable Calculus II (Second Half),Closed,Morton 103 | Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,40/40
-21412,MA 226-REE - Multivariable Calculus II (Second Half),Open,Babbio 320 | Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,38/40
-21439,MA 226-RFF - Multivariable Calculus II (Second Half),Open,Burchard 104 | Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,,Recitation,In-Person,33/37
-21472,MA 230-A - Multivariate Calc & Optimizatn,Open,Gateway North 103 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,71/80
-21501,MA 232-A - Linear Algebra,Open,Babbio 203 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Andrey Nikolaev,Lecture,In-Person,24/65
-21530,MA 232-B - Linear Algebra,Open,Peirce 120 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Andrey Nikolaev,Lecture,In-Person,54/56
-21559,MA 234-A - Complex Variables w/Applications,Open,Howe 303 (Fielding) | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Andrey Nikolaev,Lecture,In-Person,19/30
-21588,MA 240-A - Proofs and Refutations,Closed,Burchard 104 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Jan Cannizzo,Lecture,In-Person,32/32
-21617,MA 293-A - Suppl. Top. in Diff. Eqns.,Open,Kidde 228 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,0/10
-21646,MA 293-B - Suppl. Top. in Diff. Eqns.,Open,Babbio 104 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,4/10
-21675,MA 293-C - Suppl. Top. in Diff. Eqns.,Open,Kidde 228 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,3/10
-21704,MA 331-A - Intermediate Statistics,Open,Babbio 203 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Xiaohu Li,Lecture,In-Person,45/65
-21733,MA 331-B - Intermediate Statistics,Open,Gateway South 122 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Xiaohu Li,Lecture,In-Person,40/65
-21762,MA 336-A - Modern Algebra,Closed,North Building 102 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Eric Ramos,Lecture,In-Person,30/30
-21791,MA 346-A - Numerical Methods,Open,Burchard 714 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Upendra Prasad,Lecture,In-Person,19/30
-21820,MA 354-A - Introduction to Topology and Geometry,Open,Babbio 219 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,9/20
-23281,MGT 103-B6 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 310 | Friday | 1:00 PM - 2:50 PM,Hoboken - Main Campus,,Lecture,In-Person,28/28
-23308,MGT 103-B7 - Intro to Entrepreneurial Thinkng,Open,Babbio 319 | Friday | 1:00 PM - 2:50 PM,Hoboken - Main Campus,,Lecture,In-Person,24/28
-23341,MGT 103-C1 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 220 | Monday | 3:00 PM - 4:50 PM,Hoboken - Main Campus,Daniel Keoppel,Lecture,In-Person,24/24
-23370,MGT 103-C2 - Intro to Entrepreneurial Thinkng,Closed,Babbio 219 | Monday | 3:00 PM - 4:50 PM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,28/28
-23393,MGT 103-C3 - Introduction to Entrepreneurial Thinking,Waitlist,Babbio 210 | Monday | 3:00 PM - 4:50 PM,Hoboken - Main Campus,,Lecture,In-Person,28/28
-23426,MGT 103-D1 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 220 | Monday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,Daniel Keoppel,Lecture,In-Person,24/24
-23455,MGT 103-D2 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 219 | Monday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,28/28
-23478,MGT 103-D3 - Introduction to Entrepreneurial Thinking,Open,Babbio 210 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,,Lecture,In-Person,8/28
-23511,MGT 181-A - Seminar in Business,Open,McLean 414 | Monday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Theresa Howard,Seminar,In-Person,26/35
-23540,MGT 290-A - Business Career Seminar,Open,North Building 105 | Monday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,John Cardillo,Lecture,In-Person,25/50
-23569,MGT 290-B - Business Career Seminar,Closed,McLean 104 | Monday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Zachory Huxford,Lecture,In-Person,50/50
-23598,MGT 290-C - Business Career Seminar,Open,McLean 104 | Monday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Zachory Huxford,Lecture,In-Person,30/50
-23627,MGT 290-D - Business Career Seminar,Open,Edwin A. Stevens 330 | Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,John Cardillo,Lecture,In-Person,26/50
-23656,MGT 290-E - Business Career Seminar,Waitlist,Gateway South 122 | Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Alicia Pieracini,Lecture,In-Person,56/56
-23685,MGT 290-F - Business Career Seminar,Open,Babbio 122 | Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Alicia Pieracini,Lecture,In-Person,48/55
-23708,MGT 300-A - Business Communications,Open,Babbio 122 | Monday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,,Lecture,In-Person,99/100
-23735,MGT 300-B - Business Communications,Open,Gateway North 103 | Monday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,,Lecture,In-Person,66/80
-23762,MGT 300-RA - Business Communications,Closed,Babbio 304 | Thursday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/22
-23789,MGT 300-RB - Business Communications,Closed,Babbio 304 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/22
-23816,MGT 300-RC - Business Communications,Closed,Babbio 221 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,20/20
-23843,MGT 300-RD - Business Communications,Open,Babbio 210 | Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,13/20
-23870,MGT 300-RE - Business Communications,Closed,Babbio 210 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,22/22
-23897,MGT 300-RF - Business Communications,Closed,Edwin A. Stevens 130 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/22
-23924,MGT 300-RG - Business Communications,Open,Babbio 304 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,12/19
-23951,MGT 300-RH - Business Communications,Open,Edwin A. Stevens 130 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,15/19
-23978,MGT 300-RI - Business Communications,Open,Edwin A. Stevens 229A | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,17/19
-24011,MGT 301-A - Strategy,Waitlist,Babbio 321 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Jose Tribo Gine,Lecture,In-Person,39/39
-24040,MGT 301-B - Strategy,Waitlist,Babbio 321 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Jose Tribo Gine,Lecture,In-Person,39/39
-24069,MGT 301-C - Strategy,Waitlist,Babbio 320 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Sohyun Park,Lecture,In-Person,40/40
-24098,MGT 301-D - Strategy,Waitlist,Carnegie 315 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Sohyun Park,Lecture,In-Person,42/42
-24127,MGT 301-E - Strategy,Waitlist,Carnegie 315 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Sohyun Park,Lecture,In-Person,42/42
-24156,MGT 353-A - Project Management,Waitlist,McLean 209 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Martin Osei,Lecture,In-Person,45/45
-24194,MGT 412-A - Senior Design II,Open,Gateway South 121 | Monday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Ann Mooney Murphy,Lecture,In-Person,235/250
-24223,MGT 412-RA - Senior Design II,Open,Gateway South 025 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Ann Mooney Murphy,Recitation,In-Person,21/25
-24252,MGT 412-RB - Senior Design II,Open,Edwin A. Stevens 229 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Cristiano Bellavitis,Recitation,In-Person,29/30
-24281,MGT 412-RC - Senior Design II,Closed,McLean 114 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Thomas Lonon,Recitation,In-Person,25/25
-24310,MGT 412-RD - Senior Design II,Open,North Building 102 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Alfred Bentley,Recitation,In-Person,28/30
-24339,MGT 412-RE - Senior Design II,Open,Morton 205 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Theresa Howard,Recitation,In-Person,28/30
-24368,MGT 412-RF - Senior Design II,Open,Burchard 430 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Richard Dool,Recitation,In-Person,24/25
-24397,MGT 412-RG - Senior Design II,Open,Burchard 714 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Scott Omelianuk,Recitation,In-Person,20/25
-24426,MGT 412-RH - Senior Design II,Open,Edwin A. Stevens 329 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Amihai Zeltzer,Recitation,In-Person,23/25
-24455,MGT 412-RI - Senior Design II,Closed,Burchard 715 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Mathias Awuni,Recitation,In-Person,25/25
-24485,MGT 412-RK - Senior Design II,Open,Gateway South 121 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Shunzhi Zhang,Recitation,In-Person,12/15
-24508,MGT 413-A - Business Law,Waitlist,McLean 104 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,,Lecture,In-Person,50/50
-24541,MGT 413-B - Business Law,Closed,Edwin A. Stevens 330 | Thursday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Robert Meyer,Lecture,In-Person,50/50
-24570,MGT 413-C - Business Law,Open,Peirce 116 | Thursday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Robert Meyer,Lecture,In-Person,46/50
-24599,MGT 422-A - Decision Making,Waitlist,Carnegie 315 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Haoying Xu,Lecture,In-Person,39/39
-24628,MGT 422-B - Decision Making,Open,Babbio 321 | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Zvi Aronson,Lecture,In-Person,11/39
-24657,MGT 422-C - Decision Making,Waitlist,Gateway South 021 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Haoying Xu,Lecture,In-Person,39/39
-24686,MIS 110-A - Creative Problem Solving in Computing,Closed,Babbio 104 | Monday/Wednesday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,60/60
-24715,MIS 110-B - Creative Problem Solving in Computing,Open,Babbio 104 | Monday/Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,56/60
-24744,MIS 110-C - Creative Problem Solving in Computing,Open,Babbio 104 | Monday/Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,31/60
-24767,MIS 110-RA - Creative Problem Solving in Computing,Closed,Morton 205 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-24794,MIS 110-RB - Creative Problem Solving in Computing,Closed,North Building 102 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,30/30
-24821,MIS 110-RC - Creative Problem Solving in Computing,Open,Edwin A. Stevens 229 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,27/30
-24848,MIS 110-RD - Creative Problem Solving in Computing,Open,Burchard 714 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,17/30
-24875,MIS 110-RE - Creative Problem Solving in Computing,Open,Babbio 221 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,16/30
-24902,MIS 110-RF - Creative Problem Solving in Computing,Open,Burchard 714 | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,27/30
-24935,MIS 450-A - Sports Analytics,Waitlist,McLean 209 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Alkiviadis Vazacopoulos,Lecture,In-Person,39/39
-24964,MIS 460-A - Strategic Issues in IT Mgt.,Waitlist,Babbio 319 | Monday/Wednesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Cherif Amirat,Lecture,In-Person,39/39
-24993,MKT 350-A - Marketing,Open,Edwin A. Stevens 230 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Theresa Howard,Lecture,In-Person,28/39
-25022,MKT 350-B - Marketing,Open,Babbio 321 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Gaurav Sabnis,Lecture,In-Person,35/39
-25051,MKT 403-A - Mktng Strategy in Digital World,Open,Burchard 514 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Gaurav Sabnis,Lecture,In-Person,25/35
-25080,MKT 405-A - Sports Marketing,Waitlist,Peirce 116 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Gaurav Sabnis,Lecture,In-Person,39/39
-25109,MKT 445-A - Virtual & Physical Consumer Bhvr,Open,Burchard 514 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Hyewon Oh,Lecture,In-Person,16/35
-25138,NANO 200-A - Introduction to Nanotechnology,Open,Edwin A. Stevens 230 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Eui-Hyeok Yang,Lecture,In-Person,13/50
-25169,NE 424-A - Engineering Design VIII,Open,Edwin A. Stevens 231 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Muhammad Hajj,Combination,In-Person,8/10
-25199,NE 424-X6 - Engineering Design VIII,Open,Edwin A. Stevens 230 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Ronghuan Xu,Combination,In-Person,0/1
-25228,OE 224-A - Introduction to Ocean Engineering,Open,Edwin A. Stevens 130 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Jia Mi,Lecture,In-Person,16/25
-25257,OE 322-A - Engineering Design VI,Open,Burchard 715 | Thursday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Michael DeLorme,Laboratory,In-Person,7/15
-25286,OE 421-A - Modeling and Simulation Laboratory in Ocean Engineering,Open,North Building 102 | Monday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Raju Datla,Laboratory,In-Person,8/30
-25317,OE 424-A - Engineering Design VIII,Open,Edwin A. Stevens 231 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Muhammad Hajj,Laboratory,In-Person,6/15
-25346,PEP 111-B - Mechanics,Closed,Gateway South 122 | Monday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,120/120
-25375,PEP 111-C - Mechanics,Open,Kidde 228 | Monday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,102/120
-25404,PEP 111-D - Mechanics,Open,Kidde 228 | Monday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,51/120
-25433,PEP 111-E - Mechanics,Open,Gateway South 122 | Monday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,104/120
-26108,PEP 112-RE - Electricity & Magnetism,Closed,Gateway South 024 | Tuesday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/35
-26135,PEP 112-RF - Electricity & Magnetism,Open,North Building 105 | Tuesday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,9/35
-26162,PEP 112-RG - Electricity & Magnetism,Open,Burchard 715 | Tuesday | 2:00 PM - 3:50 PM,Hoboken - Main Campus,,Recitation,In-Person,25/35
-26189,PEP 112-RH - Electricity & Magnetism,Open,Edwin A. Stevens 329 | Tuesday | 2:00 PM - 3:50 PM,Hoboken - Main Campus,,Recitation,In-Person,19/35
-26216,PEP 112-RI - Electricity & Magnetism,Open,Edwin A. Stevens 329 | Tuesday | 8:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,2/35
-26243,PEP 112-RJ - Electricity & Magnetism,Open,McLean 414 | Tuesday | 7:00 PM - 8:50 PM,Hoboken - Main Campus,,Recitation,In-Person,7/35
-26270,PEP 112-RK - Electricity & Magnetism,Open,Gateway South 024 | Tuesday | 7:00 PM - 8:50 PM,Hoboken - Main Campus,,Recitation,In-Person,6/35
-26303,PEP 112-S - Electricity & Magnetism,Open,Gateway North 213 | Tuesday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Christopher Search,Lecture,In-Person,9/25
-26332,PEP 112-SR - Electricity & Magnetism,Open,Edwin A. Stevens 229A | Thursday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Christopher Search,Recitation,In-Person,9/25
-26361,PEP 151-A - Introduction to Astronomy,Open,Gateway South 122 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ting Lu,Lecture,In-Person,47/60
-26390,PEP 151-B - Introduction to Astronomy,Open,Gateway North 103 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,26/60
-26419,PEP 151-C - Introduction to Astronomy,Open,Peirce 120 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,20/56
-26448,PEP 152-A - Intro to Astrobiology,Open,Library B15 | Tuesday/Thursday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Vladimir Lukic,Lecture,In-Person,27/56
-26477,PEP 187-A - Seminar in Physics,Open,Edwin A. Stevens 229 | Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Edward Whittaker,Seminar,In-Person,13/30
-26506,PEP 201-A - Physics III for Engineering Students,Open,Gateway South 025 | Monday/Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,5/30
-26535,PEP 201-LA - Physics III for Engineering Students,Open,Burchard 517 | Tuesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,5/30
-26564,PEP 209-A - Fundamentals of Optics,Open,Burchard 430 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Stefan Strauf,Lecture,In-Person,16/30
-26593,PEP 221-A - Physics Lab I for Scientists,Open,Burchard 517 | Monday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,17/48
-26622,PEP 221-C - Physics Lab I for Scientists,Open,Burchard 517 | Tuesday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,3/48
-26651,PEP 221-D - Physics Lab I for Scientists,Open,Burchard 517 | Tuesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,8/48
-26680,PEP 221-E - Physics Lab I for Scientists,Open,Burchard 517 | Thursday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,33/48
-26709,PEP 222-A - Physics Lab II for Scientists,Open,Burchard 517 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,18/24
-26738,PEP 222-B - Physics Lab II for Scientists,Open,Burchard 517 | Wednesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,18/24
-26767,PEP 222-C - Physics Lab II for Scientists,Open,Burchard 517 | Thursday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,3/24
-26796,PEP 322-A - Engineering Design VI,Open,Burchard 517 | Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Rainer Martini,Lecture,In-Person,2/5
-26825,PEP 322-LB - Engineering Design VI,Open,Burchard 517 | Monday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Rainer Martini,Laboratory,In-Person,2/3
-26854,PEP 336-A - Introduction to Astrophysics,Open,North Building 102 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Ting Lu,Lecture,In-Person,11/30
-26883,PEP 337-A - Observational Astrophysics,Open,Burchard 521 | Monday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ting Lu,Lecture,In-Person,4/5
-26912,PEP 369-B - Introduction to Quantum Physics,Open,Edwin A. Stevens 229A | Monday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Xiaofeng Qian,Lecture,In-Person,10/25
-26942,PEP 397-A - SKIL III: Advanced Measurement Techniques and System Design,Open,Burchard 514 | Tuesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Rainer Martini,Lecture,In-Person,10/15
-26971,PEP 440-A - Astrophysical Flows: Planets  Stars  and Accretion Disks,Open,Morton 101 | Monday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,3/15
-27000,PEP 498-LA - SKIL VI,Open,Babbio 202 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Robert Pastore,Laboratory,In-Person,4/10
-27029,PIN 184-A - Pinnacle Scholar Seminar II: Contemporary Debates in AI,Open,Howe 104 | Tuesday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Katheryn Detwiler,Seminar,In-Person,23/24
-27058,PIN 184-B - Pinnacle Scholar Seminar II: The Psychology of Happiness,Open,Edwin A. Stevens 130 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Ashley Lytle,Seminar,In-Person,23/25
-27087,PIN 184-C - Pinnacle Scholar Seminar II: Sustainability and the Environment,Open,Edwin A. Stevens 229A | Monday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,Samantha Muka,Seminar,In-Person,20/21
-27116,PIN 184-D - Pinnacle Scholar Seminar II: Bioinnovation  Medicine and Health,Closed,Edwin A. Stevens 130 | Monday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Andrés Mansisidor,Seminar,In-Person,23/23
-27145,PIN 184-E - Pinnacle Scholar Seminar II: Business Psychology and Leadership,Closed,Edwin A. Stevens 229A | Monday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Theresa Howard,Seminar,In-Person,27/27
-27175,PRV 101-A - First Year Experience,Open,Gateway South 025 | Tuesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Chris Shemanski,Lecture,In-Person,2/28
-27205,PRV 101-B - First Year Experience,Open,Burchard 430 | Wednesday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Chris Shemanski,Lecture,In-Person,4/28
-27234,PRV 201-A - Frontiers of Technology: A.I. and Machine Learning,Open,Burchard 111 | Tuesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Carlo Lipizzi,Lecture,In-Person,181/200
-27263,PRV 201-B - Frontiers of Technology: A.I. and Machine Learning,Open,Burchard 111 | Tuesday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Carlo Lipizzi,Lecture,In-Person,164/200
-27292,PRV 201-C - Frontiers of Technology: A.I. and Machine Learning,Closed,Burchard 111 | Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Carlo Lipizzi,Lecture,In-Person,200/200
-27321,PRV 202-A - Frontiers of Technology: Data Science and Analytics,Closed,Burchard 111 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,125/125
-27350,PRV 202-B - Frontiers of Technology: Data Science and Analytics,Closed,Burchard 111 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,120/120
-27379,PRV 202-C - Frontiers of Technology: Data Science and Analytics,Closed,Edwin A. Stevens 222 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,118/118
-27408,PRV 203-A - Frontiers of Technology: Biotechnology,Open,Burchard 111 | Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Ellen Garven,Lecture,In-Person,103/125
-27437,PRV 203-B - Frontiers of Technology: Biotechnology,Open,Burchard 111 | Tuesday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Ellen Garven,Lecture,In-Person,71/100
-27466,PRV 203-C - Frontiers of Technology: Biotechnology,Closed,Burchard 111 | Tuesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Ellen Garven,Lecture,In-Person,100/100
-27495,PRV 204-A - Frontiers of Technology: Sustainability,Closed,Burchard 111 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Rosita Nunez,Lecture,In-Person,126/125
-27524,PRV 204-B - Frontiers of Technology: Sustainability,Closed,Burchard 111 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Rosita Nunez,Lecture,In-Person,125/125
-27553,PRV 204-C - Frontiers of Technology: Sustainability,Closed,Burchard 111 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Rosita Nunez,Lecture,In-Person,125/125
-27582,PRV 205-A - Frontiers of Technology: Quantum Technology,Closed,Burchard 111 | Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Santosh Kumar,Lecture,In-Person,125/125
-27611,PRV 205-B - Frontiers of Technology: Quantum Technology,Closed,Kidde 228 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Santosh Kumar,Lecture,In-Person,100/100
-27640,PRV 205-C - Frontiers of Technology: Quantum Technology,Open,Burchard 111 | Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Santosh Kumar,Lecture,In-Person,119/125
-27670,QF 102-A - Intro to Quantitative Finance II,Open,Babbio 104 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,George Calhoun,Lecture,In-Person,43/65
-27700,QF 102-B - Intro to Quantitative Finance II,Waitlist,Babbio 203 | Tuesday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,George Calhoun,Lecture,In-Person,65/65
-27723,QF 103-A - Intro. to Financial Tools & Tech,Open,Babbio 111 (Hanlon II) | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Lecture,In-Person,21/29
-27750,QF 103-B - Intro. to Financial Tools & Tech,Waitlist,Babbio 111 (Hanlon II) | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Lecture,In-Person,29/29
-27777,QF 103-C - Intro. to Financial Tools & Tech,Waitlist,Babbio 111 (Hanlon II) | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Lecture,In-Person,29/29
-27804,QF 103-D - Intro. to Financial Tools & Tech,Open,Babbio 432 (Hanlon Financial Systems Lab/Hanlon I) | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Lecture,In-Person,10/29
-27837,QF 112-A - Statistics Quantitative Finance,Open,Edwin A. Stevens 229 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Anthony Diaco,Lecture,In-Person,25/29
-27866,QF 112-B - Statistics Quantitative Finance,Open,Morton 205 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Anthony Diaco,Lecture,In-Person,16/29
-27895,QF 112-C - Statistics Quantitative Finance,Open,Gateway South 024 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Sveinn Olafsson,Lecture,In-Person,27/29
-27918,QF 112-RA - Statistics Quantitative Finance,Open,Babbio 219 | Monday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,27/29
-27945,QF 112-RB - Statistics Quantitative Finance,Closed,Babbio 220 | Monday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,29/29
-27972,QF 112-RC - Statistics Quantitative Finance,Open,Babbio 310 | Monday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,12/29
-28005,QF 202-A - Financial Time Series,Open,Kidde 228 | Tuesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Ionut Florescu,Lecture,In-Person,65/100
-28028,QF 202-RA - Financial Time Series,Open,Babbio 111 (Hanlon II) | Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,12/29
-28055,QF 202-RB - Financial Time Series,Closed,Babbio 111 (Hanlon II) | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,29/29
-28082,QF 202-RC - Financial Time Series,Open,Babbio 432 (Hanlon Financial Systems Lab/Hanlon I) | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,24/29
-28115,QF 302-A - Fin. Mkt. Microstructure & Trading,Open,North Building 105 | Monday/Friday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Dan Pirjol,Lecture,In-Person,46/49
-28144,QF 343-A - Intro. Stochastic Calculus for QF,Open,Gateway South 021 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Thomas Lonon,Lecture,In-Person,22/39
-28173,QF 343-B - Intro. Stochastic Calculus for QF,Open,Howe 303 (Fielding) | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Thomas Lonon,Lecture,In-Person,38/39
-28196,QF 343-RA - Intro. Stochastic Calculus for QF,Open,Babbio 321 | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,24/39
-28223,QF 343-RB - Intro. Stochastic Calculus for QF,Open,Library B15 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/39
-28256,QF 427-A - Investment Practicum I,Open,Babbio 111 (Hanlon II) | Tuesday/Thursday/Friday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Jacopo Saccheri,Lecture,In-Person,17/32
-28285,QF 428-A - Investment Practicum II,Open,Babbio 320 | Tuesday/Thursday/Friday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Jacopo Saccheri,Lecture,In-Person,23/39
+10520,ENGR 212-LO - Design of Data Acquisition Systems,Closed,Burchard 109 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,,Laboratory,In-Person,36/36
+10547,ENGR 234-A - Thermodynamics,Open,Gateway North 103 | Monday/Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Lecture,In-Person,59/72
+10574,ENGR 234-B - Thermodynamics,Open,Gateway North 103 | Monday/Wednesday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Lecture,In-Person,53/72
+10601,ENGR 234-C - Thermodynamics,Open,Gateway North 103 | Monday/Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Lecture,In-Person,68/72
+10628,ENGR 234-RA - Thermodynamics,Closed,Gateway South 024 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/36
+10655,ENGR 234-RB - Thermodynamics,Open,Babbio 319 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,23/39
+10682,ENGR 234-RC - Thermodynamics,Open,Burchard 104 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,20/36
+10709,ENGR 234-RD - Thermodynamics,Open,Carnegie 315 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,33/36
+10736,ENGR 234-RE - Thermodynamics,Open,Morton 103 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,35/36
+10763,ENGR 234-RF - Thermodynamics,Open,Burchard 104 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,33/36
+10796,ENGR 241-A - Prob & Stats with Data Sci Apps,Open,Edwin A. Stevens 222 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,71/72
+10825,ENGR 241-B - Prob & Stats with Data Sci Apps,Open,Edwin A. Stevens 222 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,69/72
+10854,ENGR 241-C - Prob & Stats with Data Sci Apps,Open,Edwin A. Stevens 222 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,61/72
+10883,ENGR 241-D - Prob & Stats with Data Sci Apps,Open,Gateway North 103 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Lecture,In-Person,65/72
+10912,ENGR 241-RA - Prob & Stats with Data Sci Apps,Closed,Burchard 104 | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
+10941,ENGR 241-RB - Prob & Stats with Data Sci Apps,Closed,Burchard 104 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
+10970,ENGR 241-RC - Prob & Stats with Data Sci Apps,Open,Burchard 104 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,35/36
+10999,ENGR 241-RD - Prob & Stats with Data Sci Apps,Closed,Burchard 102 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,36/36
+11028,ENGR 241-RE - Prob & Stats with Data Sci Apps,Open,Gateway South 024 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,33/36
+11057,ENGR 241-RF - Prob & Stats with Data Sci Apps,Open,Morton 103 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Fatemeh Mohammadi Ghahsareh,Recitation,In-Person,19/36
+11080,ENGR 241-RG - Prob & Stats with Data Sci Apps,Closed,Gateway South 024 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/36
+11107,ENGR 241-RH - Prob & Stats with Data Sci Apps,Open,Gateway South 024 | Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/36
+11924,FIN 321-A - Corporate Finance,Waitlist,Burchard 102 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ping Wang,Lecture,In-Person,35/35
+11953,FIN 321-C - Corporate Finance,Open,Howe 303 (Fielding) | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Mathias Awuni,Lecture,In-Person,17/39
+11982,FIN 321-D - Corporate Finance,Open,Gateway South 021 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Chuyi Sun,Lecture,In-Person,36/39
+12005,FIN 425-A - Portfolio Management,Open,Burchard 102 | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,,Lecture,In-Person,43/45
+12032,FIN 425-B - Portfolio Management,Closed,Burchard 102 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Lecture,In-Person,40/40
+12065,FIN 440-A - Money  Banking and Financial Institutions,Closed,Babbio 321 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Majeed Simaan,Lecture,In-Person,39/39
+12094,FIN 442-A - Fixed Income Analysis,Waitlist,Gateway South 021 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Chuyi Sun,Lecture,In-Person,39/39
+12123,FIN 442-B - Fixed Income Analysis,Waitlist,Babbio 319 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Stefano Bonini,Lecture,In-Person,39/39
+12152,FIN 442-C - Fixed Income Analysis,Open,McLean 105 | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Chuyi Sun,Lecture,In-Person,7/39
+12181,HAR 114-A - Introduction To Photography,Waitlist,Morton 210 | Thursday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Allyson Packer,Lecture,In-Person,16/16
+12210,HAR 115-A - Foundations 4D,Closed,Morton 201 | Wednesday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Christopher Manzione,Lecture,In-Person,16/16
+12239,HAR 124-A - Creativity in Context,Open,Morton 203 | Friday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Allyson Packer,Lecture,In-Person,10/16
+12268,HAR 226-A - Moving Image: In Space,Closed,Morton 201 | Friday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,16/16
+12297,HAR 250-A - Designing with Data,Open,Morton 210 | Wednesday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Jeff Thompson,Lecture,In-Person,3/16
+12326,HAR 280-A - Modern Art History and Theory,Open,Gateway South 123 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Diana Bush,Lecture,In-Person,17/20
+12355,HAR 340-A - Design II,Open,Morton 210 | Monday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Nancy Nowacek,Lecture,In-Person,11/12
+12384,HAR 342-A - Motion Graphics,Open,Morton 201 | Monday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Christopher Manzione,Lecture,In-Person,13/16
+12413,HAR 360-A - Game Design II,Closed,Morton 201 | Thursday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,12/12
+12442,HAR 371-A - Creative Programming II,Open,Morton 210 | Thursday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Jeff Thompson,Lecture,In-Person,2/12
+12471,HAR 380-A - Media Culture and Theory,Waitlist,Babbio 202 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Diana Bush,Lecture,In-Person,18/18
+12500,HAR 385-A - Contemporary Art,Waitlist,Gateway South 123 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Diana Bush,Lecture,In-Person,21/20
+12529,HAR 396-A - Creative Studio II,Open,Morton 203 | Thursday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Nancy Nowacek,Studio,In-Person,13/16
+12558,HAR 425-A - Moving Image: Advanced Projects,Open,Morton 201 | Tuesday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Christopher Manzione,Lecture,In-Person,8/16
+12587,HAR 440-A - Design III,Open,Morton 210 | Monday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Nancy Nowacek,Lecture,In-Person,2/4
+12616,HAR 460-A - Game Design III,Closed,Morton 201 | Thursday | 3:00 PM - 5:50 PM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,4/4
+12645,HAR 471-A - Creative Programming III,Open,Morton 210 | Thursday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Jeff Thompson,Lecture,In-Person,1/4
+12674,HAR 495-A - Special Topics in Art and Technology,Open,Morton 201 | Friday | 12:00 PM - 2:50 PM,Hoboken - Main Campus,Jonah King,Lecture,In-Person,10/16
+12703,HAR 499-A - Capstone II,Open,Morton 203 | Friday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Allyson Packer,Lecture,In-Person,10/16
+12732,HASS 103-A - Writing and Communications Colloquium,Open,Library B16 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,14/20
+12761,HASS 105-A - Knowledge  Nature  Culture,Closed,Morton 205 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,22/22
+12790,HASS 105-A1 - Knowledge  Nature  Culture,Closed,Peirce 220 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,22/22
+12819,HASS 105-A2 - Knowledge  Nature  Culture,Closed,Babbio 304 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,22/22
+12848,HASS 105-A3 - Knowledge  Nature  Culture,Closed,Morton 105 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Louis Segura,Lecture,In-Person,23/22
+12877,HASS 105-A4 - Knowledge  Nature  Culture,Closed,North Building 104 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,22/22
+12906,HASS 105-A5 - Knowledge  Nature  Culture,Closed,Babbio 310 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,22/22
+12935,HASS 105-A6 - Knowledge  Nature  Culture,Closed,Edwin A. Stevens 229A | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,23/22
+12964,HASS 105-A7 - Knowledge  Nature  Culture,Closed,Burchard 430 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Gabrielle Sims,Lecture,In-Person,22/22
+12993,HASS 105-A8 - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
+13022,HASS 105-A9 - Knowledge  Nature  Culture,Closed,Peirce 218 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
+13051,HASS 105-B - Knowledge  Nature  Culture,Closed,Gateway North 213 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
+13080,HASS 105-B1 - Knowledge  Nature  Culture,Closed,Peirce 218 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Rose O'Malley,Lecture,In-Person,22/22
+13109,HASS 105-B2 - Knowledge  Nature  Culture,Closed,Peirce 218 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,22/22
+13138,HASS 105-B3 - Knowledge  Nature  Culture,Closed,Gateway North 213 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,22/22
+13167,HASS 105-B4 - Knowledge  Nature  Culture,Closed,Howe 104 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,22/22
+13196,HASS 105-B5 - Knowledge  Nature  Culture,Closed,Babbio 210 | Tuesday/Thursday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Virginia Conn,Lecture,In-Person,22/22
+13225,HASS 105-B6 - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Virginia Conn,Lecture,In-Person,22/22
+13254,HASS 105-B7 - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Virginia Conn,Lecture,In-Person,23/22
+13283,HASS 105-B8 - Knowledge  Nature  Culture,Closed,Babbio 310 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,23/22
+13312,HASS 105-B9 - Knowledge  Nature  Culture,Closed,Gateway North 213 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,22/22
+13341,HASS 105-C - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,22/22
+13370,HASS 105-C1 - Knowledge  Nature  Culture,Closed,Gateway South 025 | Wednesday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Michelle Burke,Lecture,In-Person,22/22
+13399,HASS 105-D - Knowledge  Nature  Culture,Closed,Burchard 714 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Michelle Burke,Lecture,In-Person,22/22
+13428,HASS 105-E - Knowledge  Nature  Culture,Closed,Altorfer 501 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Michelle Burke,Lecture,In-Person,22/22
+13457,HASS 105-F - Knowledge  Nature  Culture,Closed,Howe 104 | Monday/Wednesday/Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,22/22
+13486,HASS 105-G - Knowledge  Nature  Culture,Closed,Babbio 221 | Monday/Wednesday/Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,22/22
+13515,HASS 105-H - Knowledge  Nature  Culture,Closed,Babbio 219 | Monday/Wednesday/Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,23/22
+13544,HASS 105-I - Knowledge  Nature  Culture,Closed,Gateway South 121 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Daniela Weiner,Lecture,In-Person,22/22
+13573,HASS 105-J - Knowledge  Nature  Culture,Closed,Altorfer 501 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Daniela Weiner,Lecture,In-Person,23/22
+13602,HASS 105-K - Knowledge  Nature  Culture,Closed,Edwin A. Stevens 229A | Wednesday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,22/22
+13631,HASS 105-L - Knowledge  Nature  Culture,Closed,ABS Engineering Center 301 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,22/22
+13660,HASS 105-M - Knowledge  Nature  Culture,Open,ABS Engineering Center 301 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,14/22
+13689,HASS 105-N - Knowledge  Nature  Culture,Closed,Babbio 304 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Sean Cashbaugh,Lecture,In-Person,22/22
+13718,HASS 105-O - Knowledge  Nature  Culture,Closed,Morton 105 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Robin Hammerman,Lecture,In-Person,22/22
+13747,HASS 105-P - Knowledge  Nature  Culture,Closed,Burchard 714 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Robin Hammerman,Lecture,In-Person,22/22
+13776,HASS 105-Q - Knowledge  Nature  Culture,Closed,Edwin A. Stevens 231 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Jason Vredenburg,Lecture,In-Person,22/22
+13805,HASS 105-R - Knowledge  Nature  Culture,Closed,Gateway North 213 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Jason Vredenburg,Lecture,In-Person,22/22
+13834,HASS 105-T - Knowledge  Nature  Culture,Closed,Gateway South 025 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,John Horgan,Lecture,In-Person,22/22
+13863,HASS 105-U - Knowledge  Nature  Culture,Closed,Morton 105 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,John Horgan,Lecture,In-Person,22/22
+13892,HASS 105-V - Knowledge  Nature  Culture,Closed,North Building 103 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Jennifer McBryan,Lecture,In-Person,22/22
+13921,HASS 105-W - Knowledge  Nature  Culture,Closed,Howe 104 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Jennifer McBryan,Lecture,In-Person,22/22
+13950,HASS 105-X - Knowledge  Nature  Culture,Closed,Babbio 221 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Billy Middleton,Lecture,In-Person,22/22
+13979,HASS 105-Y - Knowledge  Nature  Culture,Closed,Library B16 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Billy Middleton,Lecture,In-Person,23/22
+14008,HASS 105-Z - Knowledge  Nature  Culture,Closed,Babbio 220 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Lindsey Swindall,Lecture,In-Person,22/22
+14798,HLI 330-A - Classical Mythology,Waitlist,Babbio 202 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Betul Cihan Artun,Lecture,In-Person,18/18
+14827,HLI 331-A - Shakespeare,Waitlist,Babbio 202 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Anthony Pennino,Lecture,In-Person,18/18
+14856,HLI 336-A - The Short Story,Open,Morton 324 | Thursday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,Benjamin Ogden,Lecture,In-Person,15/20
+14885,HLI 341-A - 19th Century Engl. Lit: Romanticism,Waitlist,North Building 103 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Robin Hammerman,Lecture,In-Person,20/20
+14914,HLI 476-A - Contemp. Cult: Lit & Film 1950-Present,Waitlist,Morton 324 | Thursday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Billy Middleton,Lecture,In-Person,20/20
+14943,HMU 102-A - History of European Music II,Open,Kidde 350 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Aysegul Durakoglu,Lecture,In-Person,19/20
+14972,HMU 195-A - Hist of Electronic & Experimental Music,Closed,Kidde 390 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Mario Diaz de Leon,Lecture,In-Person,18/18
+15001,HMU 199-A - Creative Collaboration I,Closed,Kidde 350 | Monday | 12:30 PM - 3:00 PM,Hoboken - Main Campus,Rosana Cabán,Studio,In-Person,20/20
+15030,HMU 202-A - Music Theory II,Open,Kidde 390 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Michael Zavorskas,Lecture,In-Person,14/18
+15059,HMU 203-A - Ear Training,Open,Kidde 390 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Michael Zavorskas,Lecture,In-Person,9/12
+15088,HMU 221-A - Keyboard Studies II,Closed,Kidde 360 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Aysegul Durakoglu,Lecture,In-Person,12/12
+15117,HMU 221-B - Keyboard Studies II,Open,Kidde 360 | Monday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Junghyun Kim,Lecture,In-Person,7/12
+15146,HMU 232-EV - Sound Recording II,Open,Kidde 350 | Tuesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Rosana Cabán,Lecture,In-Person,17/18
+15175,HMU 265-A - Programming in Max,Open,Kidde 390 | Monday | 12:30 PM - 3:00 PM,Hoboken - Main Campus,Teresa Nakra,Studio,In-Person,14/18
+15204,HMU 299-A - Creative Collaboration II,Open,Kidde 390 | Friday | 11:00 AM - 1:30 PM,Hoboken - Main Campus,Michael Zavorskas,Studio,In-Person,11/12
+15233,HMU 301-EV - Communication Practices,Open,Morton 324 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Mario Diaz de Leon,Seminar,In-Person,20/25
+15262,HMU 334-A - Sound Recording IV,Closed,Kidde 350 | Thursday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Michael Flannery,Lecture,In-Person,11/10
+15291,HMU 350-A - Music of Eastern Mediterranean,Waitlist,Edwin A. Stevens 229A | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Aysegul Durakoglu,Lecture,In-Person,16/16
+15320,HMU 399-A - Creative Collaboration III,Open,Kidde 350 | Friday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Michael Flannery,Studio,In-Person,19/24
+15349,HMU 404-A - Electronic Dance Music Production,Closed,Kidde 390 | Wednesday | 11:00 AM - 1:30 PM,Hoboken - Main Campus,Mario Diaz de Leon,Lecture,In-Person,10/10
+15378,HMU 405-A - Advanced Topics in Electronic Music,Closed,Kidde 350 | Tuesday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Rosana Cabán,Lecture,In-Person,11/10
+15407,HMU 406-A - Audio Post Production,Closed,Kidde 370 | Friday | 12:30 PM - 3:00 PM,Hoboken - Main Campus,Michael Flannery,Lecture,In-Person,10/10
+15436,HMU 451-EV - Music Business II,Open,Kidde 350 | Thursday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Michael Guerriero,Lecture,In-Person,12/20
+16244,HQSS 352-A - Cognitive Neuroscience,Waitlist,Morton 324 | Tuesday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Anurag Rimzhim,Lecture,In-Person,17/16
+16273,HQSS 361-A - The U.S. Congress,Waitlist,Morton 324 | Thursday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,Michael Kowal,Lecture,In-Person,16/16
+16302,HQSS 363-A - Judicial Process,Open,Babbio 202 | Monday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Lindsey Cormack,Lecture,In-Person,14/16
+16331,HQSS 364-A - Public Opinion,Waitlist,Morton 324 | Monday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,Kristyn Karl,Lecture,In-Person,16/16
+16360,HQSS 370-A - Data Storytelling,Closed,Gateway South 024 | Monday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Patrick Chester,Lecture,In-Person,10/10
+16389,HQSS 375-A - Authoritarian Politics,Waitlist,Morton 324 | Wednesday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,Patrick Chester,Lecture,In-Person,16/16
+16418,HQSS 375-B - Authoritarian Politics,Open,Morton 324 | Monday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,Patrick Chester,Lecture,In-Person,4/16
+16447,HQSS 458-A - Sociology of Science and Technology,Waitlist,North Building 104 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Yu Tao,Lecture,In-Person,16/16
+16476,HSSC 131-A - Introduction to Anthropology,Closed,Edwin A. Stevens 229A | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Theresa Macphail,Lecture,In-Person,16/16
+16505,HSSC 311-A - Crime and Society,Closed,Edwin A. Stevens 329 | Friday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,KyungTek Chun,Lecture,In-Person,17/16
+16534,HSSC 366-A - Political Theory,Waitlist,Morton 101 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Michael Christian Jurlando,Lecture,In-Person,16/16
+16563,HSSC 371-A - Computers and Society,Open,Library B16 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Katheryn Detwiler,Lecture,In-Person,19/20
+16592,HSSC 371-B - Computers and Society,Open,ABS Engineering Center 301 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Katheryn Detwiler,Lecture,In-Person,19/20
+16621,HSSC 371-C - Computers and Society,Open,Peirce 220 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,13/20
+16650,HSSC 371-D - Computers and Society,Closed,Babbio 310 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,20/20
+16679,HSSC 371-E - Computers and Society,Closed,Peirce 216 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,20/20
+16708,HSSC 375-A - History of Psychology,Open,Altorfer 501 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Brigida Hernandez,Lecture,In-Person,17/20
+16737,HSSC 478-A - Psychology of Gender,Closed,Morton 101 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Susan Schept,Lecture,In-Person,18/18
+16766,HST 120-A - Intro to Sci. & Tech. Studies,Waitlist,Edwin A. Stevens 231 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Amber Benezra,Lecture,In-Person,20/20
+16795,HST 120-B - Intro to Sci. & Tech. Studies,Waitlist,Babbio 319 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Amber Benezra,Lecture,In-Person,20/20
+16824,HST 160-A - Intro to Science Communication,Waitlist,Morton 105 | Wednesday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Kristyn Karl,Lecture,In-Person,20/20
+16853,HST 160-B - Intro to Science Communication,Waitlist,Gateway South 121 | Wednesday/Friday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Kristyn Karl,Lecture,In-Person,20/20
+16882,HST 250-EV - Medical Humanities,Waitlist,Morton 324 | Tuesday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Mel Ferrara,Lecture,In-Person,20/20
+16911,HST 301-A - Research Design and Methods,Open,Morton 324 | Friday | 12:00 PM - 2:30 PM,Hoboken - Main Campus,Lindsey Cormack,Lecture,In-Person,7/16
+16940,HST 320-A - Science and Media,Closed,Babbio 220 | Tuesday/Thursday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Sandeep Mertia,Lecture,In-Person,20/20
+16969,HST 325-A - Visualizing Society,Open,Morton 324 | Tuesday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,William Lockett,Lecture,In-Person,13/20
+16998,HST 340-A - Global Public Health,Waitlist,Morton 324 | Thursday | 3:30 PM - 6:00 PM,Hoboken - Main Campus,Theresa Macphail,Lecture,In-Person,20/20
+17027,HST 360-A - Humans and the Environment,Open,Altorfer 501 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Samantha Muka,Lecture,In-Person,15/20
+17056,HST 370-A - Biology and Society,Open,Peirce 220 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Samantha Muka,Lecture,In-Person,13/20
+17085,HST 381-A - A.I. and Society,Waitlist,Howe 104 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Sandeep Mertia,Lecture,In-Person,20/20
+17114,HST 401-A - Seminar in Science Writing,Open,Peirce 216 | Thursday | 9:00 AM - 11:30 AM,Hoboken - Main Campus,John Horgan,Lecture,In-Person,12/16
+17143,HST 404-A - Computing and Capitalism,Waitlist,North Building 104 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Katheryn Detwiler,Lecture,In-Person,20/20
+17172,IDE 105-A - Launchpad First-Year Entrepreneurial Thinking,Open,Edwin A. Stevens 329 | Friday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,21/35
+17201,IDE 105-B - Launchpad First-Year Entrepreneurial Thinking,Open,Carnegie 315 | Friday | 1:00 PM - 2:50 PM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,44/45
+17230,IDE 315-A - Entrepreneurship Experience II,Open,Edwin A. Stevens 130 | Friday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,21/25
+17259,IDE 402-A1 - Senior Innovation: Venture Planning and Pitch,Open,Burchard 103 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Ryan Ona,Lecture,In-Person,30/39
+17288,IDE 402-A2 - Senior Innovation: Venture Planning and Pitch,Open,Babbio 320 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Martin Cohen,Lecture,In-Person,38/42
+17317,IDE 402-A3 - Senior Innovation: Venture Planning and Pitch,Waitlist,Babbio 321 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,39/39
+17346,IDE 402-A4 - Senior Innovation: Venture Planning and Pitch,Open,Burchard 102 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Joseph Papa,Lecture,In-Person,38/48
+17375,IDE 402-B1 - Senior Innovation: Venture Planning and Pitch,Open,Babbio 320 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Martin Cohen,Lecture,In-Person,33/42
+17398,IDE 402-B2 - Senior Innovation: Venture Planning and Pitch,Open,McLean 104 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Lecture,In-Person,53/54
+17431,IDE 402-B3 - Senior Innovation: Venture Planning and Pitch,Open,Howe 303 (Fielding) | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Maryam Daryabegi,Lecture,In-Person,43/48
+17460,IDE 402-B4 - Senior Innovation: Venture Planning and Pitch,Open,Edwin A. Stevens 330 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,48/54
+17489,IDE 402-B5 - Senior Innovation: Venture Planning and Pitch,Open,McLean 211 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Joseph Papa,Lecture,In-Person,41/44
+17512,IDE 402-C1 - Senior Innovation: Venture Planning and Pitch,Open,Gateway South 021 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Lecture,In-Person,26/39
+17545,IDE 402-C2 - Senior Innovation: Venture Planning and Pitch,Open,Morton 103 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Maryam Daryabegi,Lecture,In-Person,18/39
+17568,IDE 402-D1 - Senior Innovation: Venture Planning and Pitch,Open,Carnegie 315 | Friday | 5:00 PM - 5:50 PM,Hoboken - Main Campus,,Lecture,In-Person,0/45
+17595,IDE 402-E1 - Senior Innovation: Venture Planning and Pitch,Open,Burchard 102 | Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,,Lecture,In-Person,43/45
+17628,IDE 412-A - Launchpad Senior Experience II: Fundraising  Investing  and Pitching,Open,Gateway South 123 | Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,Mukund Iyengar,Lecture,In-Person,4/20
+17657,ISE 225-A - Data Infrastructures,Open,Edwin A. Stevens 229 | Tuesday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Suleyman Vural,Lecture,In-Person,15/30
+17687,ISE 322-A - Engineering Design VI,Open,ABS Engineering Center 301 | Monday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,Ali Yassine,Combination,In-Person,9/15
+17716,ISE 345-A - Modeling and Simulation,Open,Babbio 219 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Nafiseh Ghorbani Renani,Lecture,In-Person,17/30
+17745,ISE 357-A - Elements of Operations Research,Open,Babbio 310 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Teresa Zigh,Lecture,In-Person,17/30
+17775,ISE 424-A - Engineering Design VIII,Open,Burchard 103 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Hao Chen,Combination,In-Person,4/10
+17805,ISE 424-X2 - Engineering Design VIII,Closed,Gateway South 216 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Mishah Salman,Combination,In-Person,1/1
+17835,ISE 424-X3 - Engineering Design VIII,Closed,Gateway South 122 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Biruk Gebre,Combination,In-Person,1/1
+17865,ISE 424-X9 - Engineering Design VIII,Open,McLean 414 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,David Darian Muresan,Combination,In-Person,0/1
+17888,ISE 490-A - Data-Mining and Applied Machine Learning,Open,Gateway South 025 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Lecture,In-Person,27/30
+17915,LCH 101-A - Beginning Chinese I,Open,Peirce 216 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Lecture,In-Person,10/15
+17942,LCH 102-A - Beginning Chinese II,Open,Babbio 202 | Monday/Wednesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Lecture,In-Person,5/15
+17969,LFR 101-A - Beginning French I,Open,Peirce 220 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Lecture,In-Person,8/15
+17996,LFR 101-B - Beginning French I,Open,Morton 101 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Lecture,In-Person,10/15
+18029,LSP 101-A - Beginning Spanish I,Open,Edwin A. Stevens 231 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,17/18
+18058,LSP 101-B - Beginning Spanish I,Open,North Building 103 | Monday/Wednesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,19/20
+18087,LSP 102-A - Beginning Spanish II,Open,Babbio 304 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,12/15
+18116,LSP 305-A - Latin American Lit/Culture,Open,Babbio 304 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Zachary Balog,Lecture,In-Person,6/16
+18139,LTL 101-A - Beginning Italian 1,Open,Peirce 220 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,,Lecture,In-Person,7/15
+18172,MA 112-A - Calculus II for Business and Liberal Arts,Open,Gateway North 204 | Monday/Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,58/70
+18201,MA 112-B - Calculus II for Business and Liberal Arts,Open,Burchard 103 | Monday/Wednesday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,48/60
+18230,MA 112-C - Calculus II for Business and Liberal Arts,Open,Burchard 111 | Monday/Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,67/70
+18253,MA 112-RA - Calculus II for Business and Liberal Arts,Closed,Burchard 715 | Thursday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,35/35
+18280,MA 112-RB - Calculus II for Business and Liberal Arts,Open,Burchard 104 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,25/35
+18307,MA 112-RC - Calculus II for Business and Liberal Arts,Open,Burchard 104 | Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,7/35
+18334,MA 112-RD - Calculus II for Business and Liberal Arts,Open,Burchard 104 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/37
+18361,MA 112-RF - Calculus II for Business and Liberal Arts,Closed,Edwin A. Stevens 329 | Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/35
+18388,MA 112-RG - Calculus II for Business and Liberal Arts,Open,Burchard 104 | Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/37
+19064,MA 125-B - Vectors and Matrices (First Half),Open,Burchard 103 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Yi Li,Lecture,In-Person,44/60
+19093,MA 125-C - Vectors and Matrices (First Half),Closed,North Building 105 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Paul Schwartz,Lecture,In-Person,54/54
+19122,MA 125-D - Vectors and Matrices (First Half),Closed,McLean 105 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Alexander Taam,Lecture,In-Person,59/59
+19151,MA 125-E - Vectors and Matrices (First Half),Open,Burchard 111 | Monday/Wednesday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Paul Schwartz,Lecture,In-Person,63/65
+19180,MA 125-F - Vectors and Matrices (First Half),Closed,Burchard 111 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Jan Cannizzo,Lecture,In-Person,70/70
+19209,MA 125-G - Vectors and Matrices (First Half),Open,Gateway North 204 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Yi Li,Lecture,In-Person,55/65
+19238,MA 125-H - Vectors and Matrices (First Half),Open,Gateway South 216 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Jan Cannizzo,Lecture,In-Person,64/65
+20435,MA 134-A - Discrete Mathematics,Open,Babbio 104 | Monday/Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Alexander Ushakov,Lecture,In-Person,80/81
+20464,MA 134-RA - Discrete Mathematics,Open,Babbio 104 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Alexander Ushakov,Recitation,In-Person,80/81
+20493,MA 188-A - Seminar in Math Sciences,Open,Babbio 220 | Tuesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Upendra Prasad,Seminar,In-Person,8/20
+20522,MA 221-A - Differential Equations,Open,Kidde 228 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,68/70
+20551,MA 221-B - Differential Equations,Open,Babbio 104 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,61/70
+20580,MA 221-C - Differential Equations,Open,Kidde 228 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,67/70
+20609,MA 221-D - Differential Equations,Open,Burchard 103 | Monday/Wednesday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Pavel Dubovski,Lecture,In-Person,31/60
+20632,MA 221-RA - Differential Equations,Closed,Babbio 219 | Tuesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,30/30
+20659,MA 221-RB - Differential Equations,Closed,Babbio 210 | Tuesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,32/32
+20686,MA 221-RC - Differential Equations,Closed,Babbio 210 | Tuesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,30/30
+20713,MA 221-RD - Differential Equations,Open,Peirce 218 | Tuesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,29/30
+20740,MA 221-RE - Differential Equations,Open,Babbio 221 | Tuesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,29/30
+20767,MA 221-RF - Differential Equations,Open,North Building 102 | Tuesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,16/30
+20794,MA 221-RG - Differential Equations,Closed,Burchard 714 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,30/30
+20821,MA 221-RI - Differential Equations,Closed,Edwin A. Stevens 229 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,31/31
+20854,MA 222-A - Probability & Statistics,Open,Babbio 203 | Monday/Wednesday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Laurence Russ,Lecture,In-Person,25/60
+20883,MA 222-RA - Probability & Statistics,Open,Babbio 203 | Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Laurence Russ,Recitation,In-Person,25/60
+20912,MA 223-A - Introduction to Probability,Open,North Building 105 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Hong Do,Lecture,In-Person,24/50
+20941,MA 223-B - Introduction to Probability,Open,Burchard 103 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Hong Do,Lecture,In-Person,17/60
+20970,MA 225-A - Infinite Series (First Half),Open,Burchard 111 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,104/105
+20999,MA 225-B - Infinite Series (First Half),Open,Burchard 111 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,59/60
+21028,MA 225-C - Infinite Series (First Half),Open,Edwin A. Stevens 222 | Monday/Wednesday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,61/80
+21051,MA 225-RA - Infinite Series (First Half),Open,Babbio 319 | Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,41/42
+21078,MA 225-RB - Infinite Series (First Half),Open,Babbio 319 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,38/40
+21105,MA 225-RC - Infinite Series (First Half),Open,North Building 102 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,32/33
+21132,MA 225-RD - Infinite Series (First Half),Closed,Morton 103 | Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,40/40
+21159,MA 225-RE - Infinite Series (First Half),Open,Babbio 320 | Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,39/40
+21186,MA 225-RF - Infinite Series (First Half),Open,Burchard 104 | Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,,Recitation,In-Person,34/37
+21219,MA 226-AA - Multivariable Calculus II (Second Half),Open,Burchard 111 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,104/105
+21248,MA 226-BB - Multivariable Calculus II (Second Half),Closed,Burchard 111 | Monday/Wednesday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,61/60
+21277,MA 226-CC - Multivariable Calculus II (Second Half),Open,Edwin A. Stevens 222 | Monday/Wednesday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Mahmood Sohrabi,Lecture,In-Person,62/80
+21300,MA 226-RAA - Multivariable Calculus II (Second Half),Open,Babbio 319 | Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,41/42
+21327,MA 226-RBB - Multivariable Calculus II (Second Half),Closed,Babbio 319 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,40/40
+21354,MA 226-RCC - Multivariable Calculus II (Second Half),Closed,North Building 102 | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,33/33
+21381,MA 226-RDD - Multivariable Calculus II (Second Half),Closed,Morton 103 | Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,,Recitation,In-Person,40/40
+21408,MA 226-REE - Multivariable Calculus II (Second Half),Open,Babbio 320 | Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,,Recitation,In-Person,39/40
+21435,MA 226-RFF - Multivariable Calculus II (Second Half),Open,Burchard 104 | Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,,Recitation,In-Person,34/37
+21468,MA 230-A - Multivariate Calc & Optimizatn,Open,Gateway North 103 | Monday/Wednesday/Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,71/80
+21497,MA 232-A - Linear Algebra,Open,Babbio 203 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Andrey Nikolaev,Lecture,In-Person,24/65
+21526,MA 232-B - Linear Algebra,Open,Peirce 120 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Andrey Nikolaev,Lecture,In-Person,54/56
+21555,MA 234-A - Complex Variables w/Applications,Open,Howe 303 (Fielding) | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Andrey Nikolaev,Lecture,In-Person,19/30
+21584,MA 240-A - Proofs and Refutations,Closed,Burchard 104 | Monday/Wednesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Jan Cannizzo,Lecture,In-Person,32/32
+21613,MA 293-A - Suppl. Top. in Diff. Eqns.,Open,Kidde 228 | Monday/Wednesday/Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,0/10
+21642,MA 293-B - Suppl. Top. in Diff. Eqns.,Open,Babbio 104 | Monday/Wednesday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,4/10
+21671,MA 293-C - Suppl. Top. in Diff. Eqns.,Open,Kidde 228 | Monday/Wednesday/Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Roy Cardenas,Lecture,In-Person,3/10
+21700,MA 331-A - Intermediate Statistics,Open,Babbio 203 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Xiaohu Li,Lecture,In-Person,45/65
+21729,MA 331-B - Intermediate Statistics,Open,Gateway South 122 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Xiaohu Li,Lecture,In-Person,40/65
+21758,MA 336-A - Modern Algebra,Open,North Building 102 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Eric Ramos,Lecture,In-Person,29/30
+21787,MA 346-A - Numerical Methods,Open,Burchard 714 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Upendra Prasad,Lecture,In-Person,19/30
+21816,MA 354-A - Introduction to Topology and Geometry,Open,Babbio 219 | Monday/Wednesday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Daniele Alessandrini,Lecture,In-Person,9/20
+23277,MGT 103-B6 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 310 | Friday | 1:00 PM - 2:50 PM,Hoboken - Main Campus,,Lecture,In-Person,28/28
+23304,MGT 103-B7 - Intro to Entrepreneurial Thinkng,Open,Babbio 319 | Friday | 1:00 PM - 2:50 PM,Hoboken - Main Campus,,Lecture,In-Person,24/28
+23337,MGT 103-C1 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 220 | Monday | 3:00 PM - 4:50 PM,Hoboken - Main Campus,Daniel Keoppel,Lecture,In-Person,24/24
+23366,MGT 103-C2 - Intro to Entrepreneurial Thinkng,Closed,Babbio 219 | Monday | 3:00 PM - 4:50 PM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,28/28
+23389,MGT 103-C3 - Introduction to Entrepreneurial Thinking,Waitlist,Babbio 210 | Monday | 3:00 PM - 4:50 PM,Hoboken - Main Campus,,Lecture,In-Person,28/28
+23422,MGT 103-D1 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 220 | Monday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,Daniel Keoppel,Lecture,In-Person,24/24
+23451,MGT 103-D2 - Intro to Entrepreneurial Thinkng,Waitlist,Babbio 219 | Monday | 6:30 PM - 8:20 PM,Hoboken - Main Campus,Douglas Neary,Lecture,In-Person,28/28
+23474,MGT 103-D3 - Introduction to Entrepreneurial Thinking,Open,Babbio 210 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,,Lecture,In-Person,11/28
+23507,MGT 181-A - Seminar in Business,Open,McLean 414 | Monday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Theresa Howard,Seminar,In-Person,26/35
+23536,MGT 290-A - Business Career Seminar,Open,North Building 105 | Monday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,John Cardillo,Lecture,In-Person,25/50
+23565,MGT 290-B - Business Career Seminar,Closed,McLean 104 | Monday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Zachory Huxford,Lecture,In-Person,50/50
+23594,MGT 290-C - Business Career Seminar,Open,McLean 104 | Monday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Zachory Huxford,Lecture,In-Person,30/50
+23623,MGT 290-D - Business Career Seminar,Open,Edwin A. Stevens 330 | Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,John Cardillo,Lecture,In-Person,26/50
+23652,MGT 290-E - Business Career Seminar,Waitlist,Gateway South 122 | Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Alicia Pieracini,Lecture,In-Person,56/56
+23681,MGT 290-F - Business Career Seminar,Open,Babbio 122 | Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Alicia Pieracini,Lecture,In-Person,48/55
+23704,MGT 300-A - Business Communications,Open,Babbio 122 | Monday | 10:00 AM - 11:50 AM,Hoboken - Main Campus,,Lecture,In-Person,99/100
+23731,MGT 300-B - Business Communications,Open,Gateway North 103 | Monday | 5:00 PM - 6:50 PM,Hoboken - Main Campus,,Lecture,In-Person,68/80
+23758,MGT 300-RA - Business Communications,Closed,Babbio 304 | Thursday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/22
+23785,MGT 300-RB - Business Communications,Closed,Babbio 304 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/22
+23812,MGT 300-RC - Business Communications,Closed,Babbio 221 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,20/20
+23839,MGT 300-RD - Business Communications,Open,Babbio 210 | Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,13/20
+23866,MGT 300-RE - Business Communications,Closed,Babbio 210 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,22/22
+23893,MGT 300-RF - Business Communications,Closed,Edwin A. Stevens 130 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,22/22
+23920,MGT 300-RG - Business Communications,Open,Babbio 304 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,13/19
+23947,MGT 300-RH - Business Communications,Open,Edwin A. Stevens 130 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,16/19
+23974,MGT 300-RI - Business Communications,Open,Edwin A. Stevens 229A | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,17/19
+24007,MGT 301-A - Strategy,Waitlist,Babbio 321 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Jose Tribo Gine,Lecture,In-Person,39/39
+24036,MGT 301-B - Strategy,Waitlist,Babbio 321 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Jose Tribo Gine,Lecture,In-Person,39/39
+24065,MGT 301-C - Strategy,Waitlist,Babbio 320 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Sohyun Park,Lecture,In-Person,40/40
+24094,MGT 301-D - Strategy,Waitlist,Carnegie 315 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Sohyun Park,Lecture,In-Person,42/42
+24123,MGT 301-E - Strategy,Waitlist,Carnegie 315 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Sohyun Park,Lecture,In-Person,42/42
+24152,MGT 353-A - Project Management,Waitlist,McLean 209 | Wednesday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Martin Osei,Lecture,In-Person,45/45
+24190,MGT 412-A - Senior Design II,Open,Gateway South 121 | Monday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Ann Mooney Murphy,Lecture,In-Person,235/250
+24219,MGT 412-RA - Senior Design II,Open,Gateway South 025 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Ann Mooney Murphy,Recitation,In-Person,21/25
+24248,MGT 412-RB - Senior Design II,Open,Edwin A. Stevens 229 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Cristiano Bellavitis,Recitation,In-Person,29/30
+24277,MGT 412-RC - Senior Design II,Closed,McLean 114 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Thomas Lonon,Recitation,In-Person,25/25
+24306,MGT 412-RD - Senior Design II,Open,North Building 102 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Alfred Bentley,Recitation,In-Person,28/30
+24335,MGT 412-RE - Senior Design II,Open,Morton 205 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Theresa Howard,Recitation,In-Person,28/30
+24364,MGT 412-RF - Senior Design II,Open,Burchard 430 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Richard Dool,Recitation,In-Person,24/25
+24393,MGT 412-RG - Senior Design II,Open,Burchard 714 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Scott Omelianuk,Recitation,In-Person,20/25
+24422,MGT 412-RH - Senior Design II,Open,Edwin A. Stevens 329 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Amihai Zeltzer,Recitation,In-Person,23/25
+24451,MGT 412-RI - Senior Design II,Closed,Burchard 715 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Mathias Awuni,Recitation,In-Person,25/25
+24481,MGT 412-RK - Senior Design II,Open,Gateway South 121 | Monday | 11:00 AM - 12:30 PM,Hoboken - Main Campus,Shunzhi Zhang,Recitation,In-Person,12/15
+24510,MGT 413-A - Business Law,Waitlist,Babbio 104 | Monday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Eric Levine,Lecture,In-Person,52/52
+24539,MGT 413-B - Business Law,Closed,Edwin A. Stevens 330 | Thursday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Robert Meyer,Lecture,In-Person,50/50
+24568,MGT 413-C - Business Law,Open,Peirce 116 | Thursday | 6:30 PM - 9:00 PM,Hoboken - Main Campus,Robert Meyer,Lecture,In-Person,45/50
+24597,MGT 422-A - Decision Making,Waitlist,Carnegie 315 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Haoying Xu,Lecture,In-Person,39/39
+24626,MGT 422-B - Decision Making,Open,Babbio 321 | Monday/Wednesday | 8:00 AM - 9:15 AM,Hoboken - Main Campus,Zvi Aronson,Lecture,In-Person,12/39
+24655,MGT 422-C - Decision Making,Waitlist,Gateway South 021 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Haoying Xu,Lecture,In-Person,39/39
+24684,MIS 110-A - Creative Problem Solving in Computing,Closed,Babbio 104 | Monday/Wednesday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,60/60
+24713,MIS 110-B - Creative Problem Solving in Computing,Open,Babbio 104 | Monday/Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,56/60
+24742,MIS 110-C - Creative Problem Solving in Computing,Open,Babbio 104 | Monday/Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Kevin Ryan,Lecture,In-Person,31/60
+24765,MIS 110-RA - Creative Problem Solving in Computing,Closed,Morton 205 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,30/30
+24792,MIS 110-RB - Creative Problem Solving in Computing,Closed,North Building 102 | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,30/30
+24819,MIS 110-RC - Creative Problem Solving in Computing,Open,Edwin A. Stevens 229 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,27/30
+24846,MIS 110-RD - Creative Problem Solving in Computing,Open,Burchard 714 | Friday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,17/30
+24873,MIS 110-RE - Creative Problem Solving in Computing,Open,Babbio 221 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,16/30
+24900,MIS 110-RF - Creative Problem Solving in Computing,Open,Burchard 714 | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,27/30
+24933,MIS 450-A - Sports Analytics,Waitlist,McLean 209 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Alkiviadis Vazacopoulos,Lecture,In-Person,39/39
+24962,MIS 460-A - Strategic Issues in IT Mgt.,Waitlist,Babbio 319 | Monday/Wednesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Cherif Amirat,Lecture,In-Person,39/39
+24991,MKT 350-A - Marketing,Open,Edwin A. Stevens 230 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Theresa Howard,Lecture,In-Person,28/39
+25020,MKT 350-B - Marketing,Open,Babbio 321 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Gaurav Sabnis,Lecture,In-Person,35/39
+25049,MKT 403-A - Mktng Strategy in Digital World,Open,Burchard 514 | Tuesday/Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Gaurav Sabnis,Lecture,In-Person,26/35
+25078,MKT 405-A - Sports Marketing,Waitlist,Peirce 116 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Gaurav Sabnis,Lecture,In-Person,39/39
+25107,MKT 445-A - Virtual & Physical Consumer Bhvr,Open,Burchard 514 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Hyewon Oh,Lecture,In-Person,16/35
+25136,NANO 200-A - Introduction to Nanotechnology,Open,Edwin A. Stevens 230 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Eui-Hyeok Yang,Lecture,In-Person,13/50
+25167,NE 424-A - Engineering Design VIII,Open,Edwin A. Stevens 231 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Muhammad Hajj,Combination,In-Person,8/10
+25197,NE 424-X6 - Engineering Design VIII,Open,Edwin A. Stevens 230 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Ronghuan Xu,Combination,In-Person,0/1
+25226,OE 224-A - Introduction to Ocean Engineering,Open,Edwin A. Stevens 130 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Jia Mi,Lecture,In-Person,16/25
+25255,OE 322-A - Engineering Design VI,Open,Burchard 715 | Thursday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Michael DeLorme,Laboratory,In-Person,7/15
+25284,OE 421-A - Modeling and Simulation Laboratory in Ocean Engineering,Open,North Building 102 | Monday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Raju Datla,Laboratory,In-Person,8/30
+25315,OE 424-A - Engineering Design VIII,Open,Edwin A. Stevens 231 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Muhammad Hajj,Laboratory,In-Person,6/15
+25344,PEP 111-B - Mechanics,Closed,Gateway South 122 | Monday/Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,120/120
+25373,PEP 111-C - Mechanics,Open,Kidde 228 | Monday/Friday | 8:00 AM - 8:50 AM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,100/120
+25402,PEP 111-D - Mechanics,Open,Kidde 228 | Monday/Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,50/120
+25431,PEP 111-E - Mechanics,Open,Gateway South 122 | Monday/Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,107/120
+26106,PEP 112-RE - Electricity & Magnetism,Closed,Gateway South 024 | Tuesday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,35/35
+26133,PEP 112-RF - Electricity & Magnetism,Open,North Building 105 | Tuesday | 12:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,9/35
+26160,PEP 112-RG - Electricity & Magnetism,Open,Burchard 715 | Tuesday | 2:00 PM - 3:50 PM,Hoboken - Main Campus,,Recitation,In-Person,25/35
+26187,PEP 112-RH - Electricity & Magnetism,Open,Edwin A. Stevens 329 | Tuesday | 2:00 PM - 3:50 PM,Hoboken - Main Campus,,Recitation,In-Person,19/35
+26214,PEP 112-RI - Electricity & Magnetism,Open,Edwin A. Stevens 329 | Tuesday | 8:00 AM - 9:50 AM,Hoboken - Main Campus,,Recitation,In-Person,2/35
+26241,PEP 112-RJ - Electricity & Magnetism,Open,McLean 414 | Tuesday | 7:00 PM - 8:50 PM,Hoboken - Main Campus,,Recitation,In-Person,7/35
+26268,PEP 112-RK - Electricity & Magnetism,Open,Gateway South 024 | Tuesday | 7:00 PM - 8:50 PM,Hoboken - Main Campus,,Recitation,In-Person,6/35
+26301,PEP 112-S - Electricity & Magnetism,Open,Gateway North 213 | Tuesday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Christopher Search,Lecture,In-Person,9/25
+26330,PEP 112-SR - Electricity & Magnetism,Open,Edwin A. Stevens 229A | Thursday | 2:30 PM - 4:20 PM,Hoboken - Main Campus,Christopher Search,Recitation,In-Person,9/25
+26359,PEP 151-A - Introduction to Astronomy,Open,Gateway South 122 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ting Lu,Lecture,In-Person,47/60
+26388,PEP 151-B - Introduction to Astronomy,Open,Gateway North 103 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,26/60
+26417,PEP 151-C - Introduction to Astronomy,Open,Peirce 120 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,21/56
+26446,PEP 152-A - Intro to Astrobiology,Open,Library B15 | Tuesday/Thursday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Vladimir Lukic,Lecture,In-Person,27/56
+26475,PEP 187-A - Seminar in Physics,Open,Edwin A. Stevens 229 | Wednesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Edward Whittaker,Seminar,In-Person,13/30
+26504,PEP 201-A - Physics III for Engineering Students,Open,Gateway South 025 | Monday/Friday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,Samuel Hedemann,Lecture,In-Person,5/30
+26533,PEP 201-LA - Physics III for Engineering Students,Open,Burchard 517 | Tuesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,5/30
+26562,PEP 209-A - Fundamentals of Optics,Open,Burchard 430 | Tuesday/Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Stefan Strauf,Lecture,In-Person,16/30
+26591,PEP 221-A - Physics Lab I for Scientists,Open,Burchard 517 | Monday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,17/48
+26620,PEP 221-C - Physics Lab I for Scientists,Open,Burchard 517 | Tuesday | 8:00 AM - 10:50 AM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,3/48
+26649,PEP 221-D - Physics Lab I for Scientists,Open,Burchard 517 | Tuesday | 11:00 AM - 1:50 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,8/48
+26678,PEP 221-E - Physics Lab I for Scientists,Open,Burchard 517 | Thursday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,33/48
+26707,PEP 222-A - Physics Lab II for Scientists,Open,Burchard 517 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,19/24
+26736,PEP 222-B - Physics Lab II for Scientists,Open,Burchard 517 | Wednesday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,18/24
+26765,PEP 222-C - Physics Lab II for Scientists,Open,Burchard 517 | Thursday | 6:30 PM - 9:20 PM,Hoboken - Main Campus,Stefan Strauf,Laboratory,In-Person,3/24
+26794,PEP 322-A - Engineering Design VI,Open,Burchard 517 | Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Rainer Martini,Lecture,In-Person,2/5
+26823,PEP 322-LB - Engineering Design VI,Open,Burchard 517 | Monday | 9:00 AM - 11:50 AM,Hoboken - Main Campus,Rainer Martini,Laboratory,In-Person,2/3
+26852,PEP 336-A - Introduction to Astrophysics,Open,North Building 102 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Ting Lu,Lecture,In-Person,11/30
+26881,PEP 337-A - Observational Astrophysics,Open,Burchard 521 | Monday/Friday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Ting Lu,Lecture,In-Person,4/5
+26910,PEP 369-B - Introduction to Quantum Physics,Open,Edwin A. Stevens 229A | Monday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Xiaofeng Qian,Lecture,In-Person,10/25
+26940,PEP 397-A - SKIL III: Advanced Measurement Techniques and System Design,Open,Burchard 514 | Tuesday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,Rainer Martini,Lecture,In-Person,10/15
+26969,PEP 440-A - Astrophysical Flows: Planets  Stars  and Accretion Disks,Open,Morton 101 | Monday/Friday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Yashashree Jadhav,Lecture,In-Person,3/15
+26998,PEP 498-LA - SKIL VI,Open,Babbio 202 | Friday | 2:00 PM - 4:50 PM,Hoboken - Main Campus,Robert Pastore,Laboratory,In-Person,4/10
+27027,PIN 184-A - Pinnacle Scholar Seminar II: Contemporary Debates in AI,Open,Howe 104 | Tuesday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Katheryn Detwiler,Seminar,In-Person,23/24
+27056,PIN 184-B - Pinnacle Scholar Seminar II: The Psychology of Happiness,Open,Edwin A. Stevens 130 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Ashley Lytle,Seminar,In-Person,23/25
+27085,PIN 184-C - Pinnacle Scholar Seminar II: Sustainability and the Environment,Closed,Edwin A. Stevens 229A | Monday | 3:00 PM - 3:50 PM,Hoboken - Main Campus,Samantha Muka,Seminar,In-Person,21/21
+27114,PIN 184-D - Pinnacle Scholar Seminar II: Bioinnovation  Medicine and Health,Closed,Edwin A. Stevens 130 | Monday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Andrés Mansisidor,Seminar,In-Person,23/23
+27143,PIN 184-E - Pinnacle Scholar Seminar II: Business Psychology and Leadership,Open,Babbio 210 | Monday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Theresa Howard,Seminar,In-Person,27/28
+27173,PRV 101-A - First Year Experience,Open,Gateway South 025 | Tuesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Chris Shemanski,Lecture,In-Person,2/28
+27203,PRV 101-B - First Year Experience,Open,Burchard 430 | Wednesday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Chris Shemanski,Lecture,In-Person,4/28
+27232,PRV 201-A - Frontiers of Technology: A.I. and Machine Learning,Open,Burchard 111 | Tuesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Carlo Lipizzi,Lecture,In-Person,180/200
+27261,PRV 201-B - Frontiers of Technology: A.I. and Machine Learning,Open,Burchard 111 | Tuesday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Carlo Lipizzi,Lecture,In-Person,165/200
+27290,PRV 201-C - Frontiers of Technology: A.I. and Machine Learning,Closed,Burchard 111 | Wednesday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Carlo Lipizzi,Lecture,In-Person,200/200
+27319,PRV 202-A - Frontiers of Technology: Data Science and Analytics,Closed,Burchard 111 | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,125/125
+27348,PRV 202-B - Frontiers of Technology: Data Science and Analytics,Closed,Burchard 111 | Friday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,120/120
+27377,PRV 202-C - Frontiers of Technology: Data Science and Analytics,Closed,Edwin A. Stevens 222 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Jacek Ossowski,Lecture,In-Person,118/118
+27406,PRV 203-A - Frontiers of Technology: Biotechnology,Open,Burchard 111 | Wednesday | 9:00 AM - 9:50 AM,Hoboken - Main Campus,Ellen Garven,Lecture,In-Person,105/125
+27435,PRV 203-B - Frontiers of Technology: Biotechnology,Open,Burchard 111 | Tuesday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Ellen Garven,Lecture,In-Person,70/100
+27464,PRV 203-C - Frontiers of Technology: Biotechnology,Closed,Burchard 111 | Tuesday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Ellen Garven,Lecture,In-Person,100/100
+27493,PRV 204-A - Frontiers of Technology: Sustainability,Closed,Burchard 111 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Rosita Nunez,Lecture,In-Person,126/125
+27522,PRV 204-B - Frontiers of Technology: Sustainability,Closed,Burchard 111 | Thursday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,Rosita Nunez,Lecture,In-Person,125/125
+27551,PRV 204-C - Frontiers of Technology: Sustainability,Closed,Burchard 111 | Thursday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,Rosita Nunez,Lecture,In-Person,125/125
+27580,PRV 205-A - Frontiers of Technology: Quantum Technology,Closed,Burchard 111 | Thursday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,Santosh Kumar,Lecture,In-Person,125/125
+27609,PRV 205-B - Frontiers of Technology: Quantum Technology,Closed,Kidde 228 | Thursday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,Santosh Kumar,Lecture,In-Person,100/100
+27638,PRV 205-C - Frontiers of Technology: Quantum Technology,Open,Burchard 111 | Thursday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,Santosh Kumar,Lecture,In-Person,121/125
+27668,QF 102-A - Intro to Quantitative Finance II,Open,Babbio 104 | Tuesday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,George Calhoun,Lecture,In-Person,43/65
+27698,QF 102-B - Intro to Quantitative Finance II,Waitlist,Babbio 203 | Tuesday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,George Calhoun,Lecture,In-Person,65/65
+27721,QF 103-A - Intro. to Financial Tools & Tech,Open,Babbio 111 (Hanlon II) | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Lecture,In-Person,21/29
+27748,QF 103-B - Intro. to Financial Tools & Tech,Waitlist,Babbio 111 (Hanlon II) | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Lecture,In-Person,29/29
+27775,QF 103-C - Intro. to Financial Tools & Tech,Waitlist,Babbio 111 (Hanlon II) | Friday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Lecture,In-Person,29/29
+27802,QF 103-D - Intro. to Financial Tools & Tech,Open,Babbio 432 (Hanlon Financial Systems Lab/Hanlon I) | Friday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Lecture,In-Person,10/29
+27835,QF 112-A - Statistics Quantitative Finance,Open,Edwin A. Stevens 229 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Anthony Diaco,Lecture,In-Person,25/29
+27864,QF 112-B - Statistics Quantitative Finance,Open,Morton 205 | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Anthony Diaco,Lecture,In-Person,16/29
+27893,QF 112-C - Statistics Quantitative Finance,Open,Gateway South 024 | Tuesday/Thursday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Sveinn Olafsson,Lecture,In-Person,27/29
+27916,QF 112-RA - Statistics Quantitative Finance,Open,Babbio 219 | Monday | 11:00 AM - 11:50 AM,Hoboken - Main Campus,,Recitation,In-Person,27/29
+27943,QF 112-RB - Statistics Quantitative Finance,Closed,Babbio 220 | Monday | 1:00 PM - 1:50 PM,Hoboken - Main Campus,,Recitation,In-Person,29/29
+27970,QF 112-RC - Statistics Quantitative Finance,Open,Babbio 310 | Monday | 2:00 PM - 2:50 PM,Hoboken - Main Campus,,Recitation,In-Person,12/29
+28003,QF 202-A - Financial Time Series,Open,Kidde 228 | Tuesday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,Ionut Florescu,Lecture,In-Person,65/100
+28026,QF 202-RA - Financial Time Series,Open,Babbio 111 (Hanlon II) | Thursday | 9:30 AM - 10:45 AM,Hoboken - Main Campus,,Recitation,In-Person,12/29
+28053,QF 202-RB - Financial Time Series,Closed,Babbio 111 (Hanlon II) | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,29/29
+28080,QF 202-RC - Financial Time Series,Open,Babbio 432 (Hanlon Financial Systems Lab/Hanlon I) | Thursday | 11:00 AM - 12:15 PM,Hoboken - Main Campus,,Recitation,In-Person,24/29
+28113,QF 302-A - Fin. Mkt. Microstructure & Trading,Open,North Building 105 | Monday/Friday | 3:30 PM - 4:45 PM,Hoboken - Main Campus,Dan Pirjol,Lecture,In-Person,46/49
+28142,QF 343-A - Intro. Stochastic Calculus for QF,Open,Gateway South 021 | Tuesday/Thursday | 12:30 PM - 1:45 PM,Hoboken - Main Campus,Thomas Lonon,Lecture,In-Person,22/39
+28171,QF 343-B - Intro. Stochastic Calculus for QF,Open,Howe 303 (Fielding) | Tuesday/Thursday | 2:00 PM - 3:15 PM,Hoboken - Main Campus,Thomas Lonon,Lecture,In-Person,38/39
+28194,QF 343-RA - Intro. Stochastic Calculus for QF,Open,Babbio 321 | Friday | 10:00 AM - 10:50 AM,Hoboken - Main Campus,,Recitation,In-Person,24/39
+28221,QF 343-RB - Intro. Stochastic Calculus for QF,Open,Library B15 | Friday | 12:00 PM - 12:50 PM,Hoboken - Main Campus,,Recitation,In-Person,36/39
+28254,QF 427-A - Investment Practicum I,Open,Babbio 111 (Hanlon II) | Tuesday/Thursday/Friday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Jacopo Saccheri,Lecture,In-Person,17/32
+28283,QF 428-A - Investment Practicum II,Open,Babbio 320 | Tuesday/Thursday/Friday | 5:00 PM - 6:15 PM,Hoboken - Main Campus,Jacopo Saccheri,Lecture,In-Person,23/39
